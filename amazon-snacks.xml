@@ -2,6 +2,16 @@
 <rss xmlns:ns0="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <item>
+      <title>NATURE VALLEY S'mores Flavour Granola Bars, No Artificial Flavours, No Artificial Colours, Pack of 5 Bars - $3.47</title>
+      <link>https://www.amazon.ca/dp/B07N8D9WHN</link>
+      <enclosure url="https://m.media-amazon.com/images/I/81Qoktd1stL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/81Qoktd1stL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/81Qoktd1stL._AC_UL320_.jpg" />
+      <description>$3.47</description>
+      <guid isPermaLink="false">amazon-snack-B07N8D9WHN</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:08 +0000</pubDate>
+    </item>
+    <item>
       <title>Mott's Naturally Flavoured Fruit Flavoured Snacks, No Artificial Colours, Pack of 10 Pouches - $2.47</title>
       <link>https://www.amazon.ca/dp/B00FWJFIS8</link>
       <enclosure url="https://m.media-amazon.com/images/I/71psN41vxxL._AC_UL320_.jpg" type="image/jpeg" length="0" />
@@ -1062,6 +1072,6 @@ FREE delivery Nov 19 - 23 Or fastest delivery Nov 17 - 19</description>
     <link>https://homeserver42.github.io/amazon-snacks.xml</link>
     <description>Amazon Snacks</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:00:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:00:08 +0000</lastBuildDate>
   </channel>
 </rss>

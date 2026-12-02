@@ -1,6 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
+    <title>Reddit search: monitor</title>
+    <link>https://homeserver42.github.io/reddit-monitors.xml</link>
+    <description>Reddit search results for monitor</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 06:00:17 +0000</lastBuildDate>
     <item>
       <title>[Monitor] SAMSUNG 49 inch Odyssey G9 DQHD OLED (240Hz ) ($1699 - $400 = $1299) [Amazon]</title>
       <link>https://reddit.com/r/bapcsalescanada/comments/1y9sft8/monitor_samsung_49_inch_odyssey_g9_dqhd_oled/</link>
@@ -379,10 +384,5 @@
       <guid isPermaLink="false">1xrrdnr</guid>
       <pubDate>Mon, 09 Nov 2026 13:15:52 +0000</pubDate>
     </item>
-    <title>Reddit search: monitor</title>
-    <link>https://homeserver42.github.io/reddit-monitors.xml</link>
-    <description>Reddit search results for monitor</description>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:00:12 +0000</lastBuildDate>
   </channel>
 </rss>

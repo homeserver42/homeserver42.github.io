@@ -13924,6 +13924,50 @@
       <guid isPermaLink="false">https://candyfunhouse.ca/products/7720079851579</guid>
       <pubDate>2026-07-24T10:12:42-04:00</pubDate>
     </item>
+
+
+    <item>
+      <title>TEST A (body image URL differs) – Cooper's Crunchy Drumsticks Chocolate - 50g</title>
+      <link>https://www.candyfunhouse.ca/products/coopers-crunchy-drumsticks-chocolate-50g?test=a</link>
+      <enclosure url="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669" medium="image" />
+      <ns0:thumbnail url="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669" />
+      <description>&lt;p&gt;&lt;a href="https://www.candyfunhouse.ca/products/coopers-crunchy-drumsticks-chocolate-50g"&gt;Cooper&amp;#x27;s Crunchy Drumsticks Chocolate - 50g&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;$2.69 CAD (was $4.49 CAD, 40% off)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669&amp;amp;width=400" alt="Cooper&amp;#x27;s Crunchy Drumsticks Chocolate - 50g" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">feedly-image-test-a-1</guid>
+      <pubDate>Wed, 02 Dec 2026 00:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>TEST B (body image only, no media) – Cooper's Crunchy Drumsticks Chocolate - 50g</title>
+      <link>https://www.candyfunhouse.ca/products/coopers-crunchy-drumsticks-chocolate-50g?test=b</link>
+      <description>&lt;p&gt;&lt;a href="https://www.candyfunhouse.ca/products/coopers-crunchy-drumsticks-chocolate-50g"&gt;Cooper&amp;#x27;s Crunchy Drumsticks Chocolate - 50g&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;$2.69 CAD (was $4.49 CAD, 40% off)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669" alt="Cooper&amp;#x27;s Crunchy Drumsticks Chocolate - 50g" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">feedly-image-test-b-1</guid>
+      <pubDate>Wed, 02 Dec 2026 00:31:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>TEST C (forced JPEG everywhere) – Cooper's Crunchy Drumsticks Chocolate - 50g</title>
+      <link>https://www.candyfunhouse.ca/products/coopers-crunchy-drumsticks-chocolate-50g?test=c</link>
+      <enclosure url="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669&amp;format=pjpg&amp;width=400" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669&amp;format=pjpg&amp;width=400" medium="image" />
+      <ns0:thumbnail url="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669&amp;format=pjpg&amp;width=400" />
+      <description>&lt;p&gt;&lt;a href="https://www.candyfunhouse.ca/products/coopers-crunchy-drumsticks-chocolate-50g"&gt;Cooper&amp;#x27;s Crunchy Drumsticks Chocolate - 50g&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;$2.69 CAD (was $4.49 CAD, 40% off)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src="https://cdn.shopify.com/s/files/1/0250/7483/files/coopers-crunchy-drumsticks-chocolate-50g-Candy-Funhouse-2026.png?v=1787062669&amp;amp;format=pjpg&amp;amp;width=400" alt="Cooper&amp;#x27;s Crunchy Drumsticks Chocolate - 50g" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">feedly-image-test-c-1</guid>
+      <pubDate>Wed, 02 Dec 2026 00:32:00 +0000</pubDate>
+    </item>
+
+
+
     <title>Candy Funhouse Sweet Deals</title>
     <link>https://homeserver42.github.io/candy-funhouse.xml</link>
     <description>Candy Funhouse Sweet Deals</description>

@@ -5,7 +5,17 @@
     <link>https://homeserver42.github.io/amazon-snacks.xml</link>
     <description>Amazon Snacks</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:00:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:00:09 +0000</lastBuildDate>
+    <item>
+      <title>NESTLÉ Mini Bars &amp; Candies, 237 g - $7.49</title>
+      <link>https://www.amazon.ca/dp/B0D7D6LTPR</link>
+      <enclosure url="https://m.media-amazon.com/images/I/81WT4LwQtmL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/81WT4LwQtmL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/81WT4LwQtmL._AC_UL320_.jpg" />
+      <description>$7.49</description>
+      <guid isPermaLink="false">amazon-snack-B0D7D6LTPR</guid>
+      <pubDate>Wed, 09 Dec 2026 22:00:09 +0000</pubDate>
+    </item>
     <item>
       <title>Terre dei Trulli Tarallini Italian Crackers, Extra Virgin Olive Oil, 230 g - $10.00</title>
       <link>https://www.amazon.ca/dp/B0FDQC3ZP3</link>

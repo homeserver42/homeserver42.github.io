@@ -1,5 +1,5 @@
 // Keeps the gallery usable without a connection: fresh when online, last saved copy otherwise.
-const PAGES = "pages-260f73f254", PHOTOS = "photos";
+const PAGES = "pages-75eae534b0", PHOTOS = "photos";
 
 self.addEventListener("install", e => e.waitUntil(
   caches.open(PAGES).then(c => c.addAll(["./", "style.css", "app.js", "data.json"].map(u => new Request(u, { cache: "reload" }))))

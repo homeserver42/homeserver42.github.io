@@ -52,7 +52,10 @@ function search(list, words) {
 }
 
 /* ---------- drawing */
+// Phones get a plain list: no photos (they aren't even downloaded) and no tag buttons. Same condition as in style.css.
+const PHONE = matchMedia("(max-width: 699px), (pointer: coarse) and (max-height: 500px)");
 function picture(c) {
+  if (PHONE.matches) return "";
   if (!c.p) {
     const icon = [...c.g].reverse().find(t => ICONS[t]) || "meal";
     const tile = el("div", { className: "ph", ariaHidden: "true" }, ICONS[icon]);
@@ -202,9 +205,11 @@ async function start() {
   $("q").oninput = () => { clearTimeout(wait); wait = setTimeout(changed, 120); };
   $("q").onkeydown = e => { if (e.key === "Enter") $("q").blur(); };  // hides the phone keyboard
   $("detail").onclick = e => { if (e.target === $("detail")) $("detail").close(); };
+  PHONE.onchange = draw;
   draw();
 }
 start();
+if (PHONE.matches && "caches" in window) caches.delete("photos").catch(() => {});  // saved by earlier versions of the page
 if ("serviceWorker" in navigator) {
   // Also refresh a page that was left open, when you return to it after something was published
   const hadOne = navigator.serviceWorker.controller;

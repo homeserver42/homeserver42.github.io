@@ -1,5 +1,6 @@
 // Keeps the gallery usable without a connection: fresh when online, last saved copy otherwise.
-const PAGES = "pages-42e96df86b", PHOTOS = "photos";
+const PAGES = "pages-fe626afce5", PHOTOS = "photos";
+let slow = 0;  // when the connection last took too long
 
 self.addEventListener("install", e => e.waitUntil(
   caches.open(PAGES).then(c => c.addAll(["./", "style.css", "app.js", "data.json"].map(u => new Request(u, { cache: "reload" }))))
@@ -22,14 +23,23 @@ self.addEventListener("fetch", e => {
     }));
     return;
   }
+  const key = url.origin + url.pathname;
   e.respondWith(caches.open(PAGES).then(async c => {
-    try {
-      // GitHub lets browsers reuse files for 10 minutes; "no-cache" always asks whether there is a newer one
-      const r = await fetch(url.href, { cache: "no-cache", signal: AbortSignal.timeout(5000) });
-      if (r.ok) c.put(e.request, r.clone());
+    const saved = await c.match(key) || (e.request.mode === "navigate" && await c.match("./"));
+    // GitHub lets browsers reuse files for 10 minutes; "no-cache" always asks whether there is a newer one
+    const fresh = fetch(url.href, { cache: "no-cache" }).then(async r => {
+      if (r.ok) await c.put(key, r.clone());  // also waits until all of it has arrived
       return r;
-    } catch (err) {
-      return (await c.match(e.request, { ignoreSearch: true })) || Response.error();
-    }
+    });
+    if (!saved) return fresh;
+    let answered = false;
+    e.waitUntil(fresh.catch(() => {}).then(() => { answered = true; }));
+    return Promise.race([  // on a bad connection, don't wait for it
+      fresh.then(r => r.ok ? r : saved, () => saved),
+      new Promise(done => setTimeout(() => {
+        if (!answered) slow = Date.now();
+        done(saved);
+      }, Date.now() - slow < 10000 ? 0 : 2000)),  // wait once, not again for each file of the page
+    ]);
   }));
 });

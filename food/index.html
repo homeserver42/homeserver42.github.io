@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1a18" media="(prefers-color-scheme: dark)">
+<title>Favorite foods</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍫</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Search favorites" aria-label="Search" autocomplete="off" autocapitalize="off" spellcheck="false">
+  </div>
+  <div id="cats" class="chips strip" role="group" aria-label="Category"></div>
+  <div id="subs" class="chips strip" role="group" aria-label="Sub-category" hidden></div>
+</header>
+<main>
+  <p id="count" class="muted" role="status"></p>
+  <div id="cards"></div>
+</main>
+<dialog id="detail" aria-labelledby="dname"></dialog>
+<script src="app.js"></script>
+</body>
+</html>

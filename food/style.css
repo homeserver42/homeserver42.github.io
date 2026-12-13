@@ -68,12 +68,8 @@ dialog h2 { margin: 0 0 .4rem; padding: 0; border: 0; font-size: 1.25rem; }
 dialog .chips { margin: .8rem 0 1.2rem; }
 dialog p { margin: .4rem 0 .9rem; line-height: 1.45; overflow-wrap: anywhere; }
 
-/* Phones: only the search bar and text. Same condition as PHONE in app.js. */
+/* Phones: only the search bar and the lines that match. Same condition as PHONE in app.js. */
+.line { margin: 0; padding: .7rem 0; border-bottom: 1px solid var(--line); line-height: 1.4; overflow-wrap: anywhere; }
 @media (max-width: 699px), (pointer: coarse) and (max-height: 500px) {
-  .strip, dialog .chips { display: none; }
-  .cards, details details > .cards { display: block; padding: 0; }
-  .card { display: block; width: 100%; padding: .7rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; contain-intrinsic-size: auto 2.7rem; }
-  .card b { display: block; padding: 0; font-size: 1rem; font-weight: normal; }
-  details details[open]:not(:last-child) { margin-bottom: 2rem; }
-  dialog button { margin-top: .4rem; }
+  .strip { display: none; }
 }

@@ -7,12 +7,15 @@ const ICONS = {
   meal: "🍽️", vegetarian: "🧀", seafood: "🐟", egg: "🍳", "frozen-dinners": "🥟", pork: "🥓", beef: "🥩", chicken: "🍗", "lamb-goat": "🍖", duck: "🦆", turkey: "🦃",
   ingredient: "🛒", "canned-tuna": "🐟", sauce: "🥫", "hot-sauce": "🌶️", "deli-meat": "🥓", side: "🍟", restaurants: "🍴", "protein-powder": "💪",
 };
+const { compare } = new Intl.Collator("en", { numeric: true });
 let D, on = new Set();
 
 const NAMES = { "non-carbonated": "non-carbonated", "lamb-goat": "lamb & goat", chips: "chips, crackers & popcorn", pudding: "pudding, jello & yogurt" };
 const label = t => NAMES[t] || t.replace(/-/g, " ");
 const title = t => label(t)[0].toUpperCase() + label(t).slice(1);
-const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ'’]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ'’]/g, "")
+  .replace(/(^|[^\p{L}\p{N}])(\p{L})&(?=\p{L})/gu, "$1$2_")  // "m&m" stays one word
+  .replace(/[^\p{L}\p{N}_]+/gu, " ").trim();
 
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
@@ -21,41 +24,13 @@ function el(tag, props = {}, ...kids) {
   return e;
 }
 
-/* ---------- search: every word must match; a one-letter typo is fine in longer words */
-function near(a, b) {  // edit distance (with swapped neighbours) of at most 1
-  if (a === b) return true;
-  if (Math.abs(a.length - b.length) > 1) return false;
-  let i = 0;
-  while (i < a.length && a[i] === b[i]) i++;
-  const x = a.slice(i), y = b.slice(i);
-  return x.slice(1) === y.slice(1) || x.slice(1) === y || x === y.slice(1) ||
-    (x[0] === y[1] && x[1] === y[0] && x.slice(2) === y.slice(2));
-}
-function index(item, text) {
-  item.s = norm(text);
-  item.w = item.s.split(" ");
-  item.j = item.s.replace(/ /g, "");  // "kitkat" finds "Kit Kat"
-}
-function score(item, words) {  // 0 = no match, 2 = literal, 1 = with a typo
-  let s = 2;
-  for (const w of words) {
-    if (item.s.includes(w) || (w.length > 3 && item.j.includes(w))) continue;
-    if (w.length > 3 && item.w.some(x => x[0] === w[0] && near(x, w))) s = 1;
-    else return 0;
-  }
-  return s;
-}
-function search(list, words) {
-  if (!words.length) return list;
-  const hits = list.map(x => [score(x, words), x]).filter(h => h[0]);
-  return hits.sort((a, b) => b[0] - a[0]).map(h => h[1]);  // stable, so it stays alphabetical
-}
+/* ---------- search: every word must occur literally (ignoring case, accents and punctuation) */
+const search = (list, words, where) => list.filter(c => words.every(w => c[where].includes(w)));
 
 /* ---------- drawing */
-// Phones get a plain list: no photos (they aren't even downloaded) and no tag buttons. Same condition as in style.css.
+// Phones get only the lines that match the search, as text. Same condition as in style.css.
 const PHONE = matchMedia("(max-width: 699px), (pointer: coarse) and (max-height: 500px)");
 function picture(c) {
-  if (PHONE.matches) return "";
   if (!c.p) {
     const icon = [...c.g].reverse().find(t => ICONS[t]) || "meal";
     const tile = el("div", { className: "ph", ariaHidden: "true" }, ICONS[icon]);
@@ -146,9 +121,23 @@ function sections(cards) {
   if (!on.size) for (const t of D.labels) out.push(section(title(t), cards.filter(c => c.g.includes(t)), cats));
   return out.filter(s => s.children.length > 1);
 }
+/* The line as written in favorites.txt; a restaurant's food with the restaurant in front */
+function lineText(c) {
+  if (!c.o) return c.n;
+  if (!c.g.includes("restaurants")) return c.o;
+  return norm(c.n).endsWith(norm(c.o)) ? c.n : `${c.n} – ${c.o}`;
+}
+function drawPhone(words) {
+  const found = words.length ? search(D.cards, words, "line").map(lineText).sort(compare) : [];
+  $("cards").replaceChildren(...found.map(text => el("p", { className: "line" }, text)));
+  $("count").hidden = !words.length || found.length > 0;
+  $("count").textContent = "No favorites match.";
+  history.replaceState(null, "", "#" + (words.length ? new URLSearchParams({ q: $("q").value.trim() }) : ""));
+}
 function draw() {
   const words = norm($("q").value).split(" ").filter(Boolean);
-  const cards = search(D.cards.filter(c => [...on].every(t => c.g.includes(t))), words);
+  if (PHONE.matches) return drawPhone(words);
+  const cards = search(D.cards.filter(c => [...on].every(t => c.g.includes(t))), words, "all");
   $("cards").replaceChildren(...sections(cards));
   drawChips();
   $("count").hidden = !filtered();
@@ -194,9 +183,11 @@ async function start() {
     $("count").textContent = "Couldn't load the list. Check your connection and reload.";
     return;
   }
-  const { compare } = new Intl.Collator("en", { numeric: true });
   D.cards.sort((a, b) => compare(a.n, b.n));
-  for (const c of D.cards) index(c, [c.n, c.o, c.h, ...c.g.map(label)].filter(Boolean).join(" "));
+  for (const c of D.cards) {
+    c.line = norm([c.n, c.o].filter(Boolean).join(" "));
+    c.all = norm([c.line, c.h, ...c.g.map(label)].filter(Boolean).join(" "));
+  }
   const p = new URLSearchParams(location.hash.slice(1));
   $("q").value = p.get("q") || "";
   const tags = (p.get("tags") || "").split(","), cat = tags.find(isCat);

@@ -5,7 +5,7 @@ const ICONS = {
   drink: "🥤", carbonated: "🥤", "non-carbonated": "🧃", alcohol: "🍺", fruit: "🍑", cheese: "🧀", vegetables: "🥦", spice: "🌿",
   dessert: "🍮", "baked-goods": "🥐", pie: "🥧", "ice-cream": "🍦", pudding: "🍮",
   meal: "🍽️", vegetarian: "🧀", seafood: "🐟", egg: "🍳", "frozen-dinners": "🥟", pork: "🥓", beef: "🥩", chicken: "🍗", "lamb-goat": "🍖", duck: "🦆", turkey: "🦃",
-  sauce: "🥫", "hot-sauce": "🌶️", "deli-meat": "🥓", side: "🍟", restaurants: "🍴", "protein-powder": "💪",
+  ingredient: "🛒", "canned-tuna": "🐟", sauce: "🥫", "hot-sauce": "🌶️", "deli-meat": "🥓", side: "🍟", restaurants: "🍴", "protein-powder": "💪",
 };
 let D, on = new Set();
 

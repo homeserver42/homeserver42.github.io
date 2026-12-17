@@ -1,5 +1,5 @@
 // Keeps the gallery usable without a connection: fresh when online, last saved copy otherwise.
-const PAGES = "pages-e7b1235836", PHOTOS = "photos";
+const PAGES = "pages-99ab300a59", PHOTOS = "photos";
 let slow = 0;  // when the connection last took too long
 
 self.addEventListener("install", e => e.waitUntil(

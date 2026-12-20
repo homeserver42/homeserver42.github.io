@@ -5,7 +5,27 @@
     <link>https://homeserver42.github.io/amazon-snacks.xml</link>
     <description>Amazon Snacks</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 22:00:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:00:09 +0000</lastBuildDate>
+    <item>
+      <title>PEZ Candy Refill - 8 count, 68g, Assorted Fruit Flavours - $4.73</title>
+      <link>https://www.amazon.ca/dp/B0HWH6Z5HB</link>
+      <enclosure url="https://m.media-amazon.com/images/I/61SIjla61wL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/61SIjla61wL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/61SIjla61wL._AC_UL320_.jpg" />
+      <description>$4.73</description>
+      <guid isPermaLink="false">amazon-snack-B0HWH6Z5HB</guid>
+      <pubDate>Sun, 20 Dec 2026 22:00:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>UNREAL Milk Chocolate Gems, Candy-Coated Chocolate Pieces, 142 g Bag - $10.99</title>
+      <link>https://www.amazon.ca/dp/B0HWGL55YF</link>
+      <enclosure url="https://m.media-amazon.com/images/I/7186wiFOpvL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/7186wiFOpvL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/7186wiFOpvL._AC_UL320_.jpg" />
+      <description>$10.99</description>
+      <guid isPermaLink="false">amazon-snack-B0HWGL55YF</guid>
+      <pubDate>Sun, 20 Dec 2026 22:00:09 +0000</pubDate>
+    </item>
     <item>
       <title>UNREAL Dark Chocolate Caramel Peanut Nougat Bars, 95 g Bag - $10.99</title>
       <link>https://www.amazon.ca/dp/B0HWHHCXPY</link>

@@ -202,9 +202,14 @@ async function start() {
 start();
 if (PHONE.matches && "caches" in window) caches.delete("photos").catch(() => {});  // saved by earlier versions of the page
 if ("serviceWorker" in navigator) {
-  // Also refresh a page that was left open, when you return to it after something was published
+  // The page opens from the saved copy; once a newer one is saved, show it. Not while typing or reading
+  // results: then when you come back to the page.
   const hadOne = navigator.serviceWorker.controller;
-  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadOne) location.reload(); });
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!hadOne) return;
+    if (document.hidden || (!filtered() && document.activeElement !== $("q"))) return location.reload();
+    document.addEventListener("visibilitychange", () => location.reload(), { once: true });
+  });
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(r => {
     document.addEventListener("visibilitychange", () => { if (!document.hidden) r.update().catch(() => {}); });
   }).catch(() => {});

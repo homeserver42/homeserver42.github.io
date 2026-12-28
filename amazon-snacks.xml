@@ -5,7 +5,17 @@
     <link>https://homeserver42.github.io/amazon-snacks.xml</link>
     <description>Amazon Snacks</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:00:07 +0000</lastBuildDate>
+    <item>
+      <title>Chiwis Dark Chocolate Drizzled Orange Chips, 60 g - $7.99</title>
+      <link>https://www.amazon.ca/dp/B0HX815KH3</link>
+      <enclosure url="https://m.media-amazon.com/images/I/81zy+XmVqvL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/81zy+XmVqvL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/81zy+XmVqvL._AC_UL320_.jpg" />
+      <description>$7.99</description>
+      <guid isPermaLink="false">amazon-snack-B0HX815KH3</guid>
+      <pubDate>Mon, 28 Dec 2026 22:00:07 +0000</pubDate>
+    </item>
     <item>
       <title>Cadbury Creme Egg Bar, Creme-Filled Centre, Milk Chocolate Shell, 123g Bar - $4.99</title>
       <link>https://www.amazon.ca/dp/B0HPD41TV7</link>

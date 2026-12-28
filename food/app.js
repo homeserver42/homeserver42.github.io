@@ -189,7 +189,7 @@ async function start() {
     c.all = norm([c.line, c.h, ...c.g.map(label)].filter(Boolean).join(" "));
   }
   const p = new URLSearchParams(location.hash.slice(1));
-  $("q").value = p.get("q") || "";
+  $("q").value = PHONE.matches ? "" : p.get("q") || "";  // phones always open with an empty search
   const tags = (p.get("tags") || "").split(","), cat = tags.find(isCat);
   on = new Set(tags.filter(t => t === cat || D.labels.includes(t) || (cat && D.categories[cat].includes(t))));
   let wait;
@@ -197,6 +197,13 @@ async function start() {
   $("q").onkeydown = e => { if (e.key === "Enter") $("q").blur(); };  // hides the phone keyboard
   $("detail").onclick = e => { if (e.target === $("detail")) $("detail").close(); };
   PHONE.onchange = draw;
+  // Leaving the app on a phone clears the search, so it's empty on return
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden || !PHONE.matches) return;
+    clearTimeout(wait);
+    $("q").value = "";
+    changed();
+  });
   draw();
 }
 start();

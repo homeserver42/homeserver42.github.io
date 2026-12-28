@@ -1,6 +1,6 @@
 // Opens instantly from the saved copy, also offline. Each publish changes VERSION, so the browser installs
 // the new copy in the background and the page then reloads (app.js).
-const VERSION = "03fd51b06f", PAGES = "pages-" + VERSION, PHOTOS = "photos";
+const VERSION = "e7b228f907", PAGES = "pages-" + VERSION, PHOTOS = "photos";
 const FILES = ["./", "style.css", "app.js", "data.json"];
 
 self.addEventListener("install", e => e.waitUntil(

@@ -207,7 +207,6 @@ async function start() {
   draw();
 }
 start();
-if (PHONE.matches && "caches" in window) caches.delete("photos").catch(() => {});  // saved by earlier versions of the page
 if ("serviceWorker" in navigator) {
   // The page opens from the saved copy; once a newer one is saved, show it. Not while typing or reading
   // results: then when you come back to the page.

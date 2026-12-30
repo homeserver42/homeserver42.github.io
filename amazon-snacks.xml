@@ -5,7 +5,37 @@
     <link>https://homeserver42.github.io/amazon-snacks.xml</link>
     <description>Amazon Snacks</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:00:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:00:11 +0000</lastBuildDate>
+    <item>
+      <title>SOUR PATCH KIDS Crunchers Soft &amp; Chewy Candy with a Crunchy Coating, 134G - $3.27</title>
+      <link>https://www.amazon.ca/dp/B0HPCLS2BY</link>
+      <enclosure url="https://m.media-amazon.com/images/I/81xL6+JMQjL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/81xL6+JMQjL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/81xL6+JMQjL._AC_UL320_.jpg" />
+      <description>$3.27</description>
+      <guid isPermaLink="false">amazon-snack-B0HPCLS2BY</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>FERRERO RAFFAELLO Premium Coconut Almond Specialty - 8-Piece Gift Box - 80g - $10.99</title>
+      <link>https://www.amazon.ca/dp/B0HDRG8966</link>
+      <enclosure url="https://m.media-amazon.com/images/I/71eJY3raDgL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/71eJY3raDgL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/71eJY3raDgL._AC_UL320_.jpg" />
+      <description>$10.99</description>
+      <guid isPermaLink="false">amazon-snack-B0HDRG8966</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lindt Valentine AMOUR Milk Chocolate Bear Pack 30g - $6.39</title>
+      <link>https://www.amazon.ca/dp/B0DQ5W9XDD</link>
+      <enclosure url="https://m.media-amazon.com/images/I/71tor8nIdSL._AC_UL320_.jpg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://m.media-amazon.com/images/I/71tor8nIdSL._AC_UL320_.jpg" medium="image" />
+      <ns0:thumbnail url="https://m.media-amazon.com/images/I/71tor8nIdSL._AC_UL320_.jpg" />
+      <description>$6.39</description>
+      <guid isPermaLink="false">amazon-snack-B0DQ5W9XDD</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:11 +0000</pubDate>
+    </item>
     <item>
       <title>Chiwis Dark Chocolate Drizzled Orange Chips, 60 g - $7.99</title>
       <link>https://www.amazon.ca/dp/B0HX815KH3</link>

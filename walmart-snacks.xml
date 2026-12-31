@@ -1,17 +1,207 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss xmlns:ns0="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Walmart Snacks</title>
     <link>https://homeserver42.github.io/walmart-snacks.xml</link>
     <description>Newest Walmart.ca snacks and candy</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:01:41 +0000</lastBuildDate>
+    <item>
+      <title>SinFit Protein Chips - Ranch - $3.77</title>
+      <link>https://www.walmart.ca/en/ip/SinFit-Protein-Chips-Ranch/6000208773154</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/ccc63a6c-c152-454c-8a98-40eeefe8196a.2c0eb17aeba0c5b69154b1365e5bcadb.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/ccc63a6c-c152-454c-8a98-40eeefe8196a.2c0eb17aeba0c5b69154b1365e5bcadb.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/ccc63a6c-c152-454c-8a98-40eeefe8196a.2c0eb17aeba0c5b69154b1365e5bcadb.jpeg" />
+      <description>&lt;p&gt;$3.77&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/ccc63a6c-c152-454c-8a98-40eeefe8196a.2c0eb17aeba0c5b69154b1365e5bcadb.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-314P9DJSYPD3</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oishi Tomato Flavored Potato Stix Crispy Potato Snack 40g From China - $3.99</title>
+      <link>https://www.walmart.ca/en/ip/Oishi-Tomato-Flavored-Potato-Stix-Crispy-Potato-Snack-40g-From-China/1A3OKOOHCGEN</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/5200f29b-86d6-4766-bc77-9d03aaad8a8d.6e9b9804bd44dce218d2b14148f1cfcb.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5200f29b-86d6-4766-bc77-9d03aaad8a8d.6e9b9804bd44dce218d2b14148f1cfcb.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/5200f29b-86d6-4766-bc77-9d03aaad8a8d.6e9b9804bd44dce218d2b14148f1cfcb.jpeg" />
+      <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/5200f29b-86d6-4766-bc77-9d03aaad8a8d.6e9b9804bd44dce218d2b14148f1cfcb.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-1A3OKOOHCGEN</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moose Munchies Candy Co Snickerdoodle Fudge - $8.99</title>
+      <link>https://www.walmart.ca/en/ip/Moose-Munchies-Candy-Co-Snickerdoodle-Fudge/64BOPTON30KI</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/ea7867b8-3755-4ca1-be54-b07d6078f36a.de4f8cc29e9d9062ada86dc2a4281f94.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/ea7867b8-3755-4ca1-be54-b07d6078f36a.de4f8cc29e9d9062ada86dc2a4281f94.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/ea7867b8-3755-4ca1-be54-b07d6078f36a.de4f8cc29e9d9062ada86dc2a4281f94.jpeg" />
+      <description>&lt;p&gt;$8.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/ea7867b8-3755-4ca1-be54-b07d6078f36a.de4f8cc29e9d9062ada86dc2a4281f94.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-64BOPTON30KI</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kehar Foods Dried Chilli Mango Slices - 200gm | Spicy &amp; Tangy Dried Mango with a Kick of Chili | Natural &amp; Healthy Snack. - $11.99</title>
+      <link>https://www.walmart.ca/en/ip/Kehar-Foods-Dried-Chilli-Mango-Slices-200gm-Spicy-Tangy-Dried-Mango-with-a-Kick-of-Chili-Natural-Healthy-Snack/155DFF8F36S3</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/5bbbc004-d674-4a27-a58f-83f2bf4d62f8.f7bfc745025c74b9b66e5a0aab1ebe11.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5bbbc004-d674-4a27-a58f-83f2bf4d62f8.f7bfc745025c74b9b66e5a0aab1ebe11.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/5bbbc004-d674-4a27-a58f-83f2bf4d62f8.f7bfc745025c74b9b66e5a0aab1ebe11.jpeg" />
+      <description>&lt;p&gt;$11.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/5bbbc004-d674-4a27-a58f-83f2bf4d62f8.f7bfc745025c74b9b66e5a0aab1ebe11.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-155DFF8F36S3</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chocolate Fudge - $8.99</title>
+      <link>https://www.walmart.ca/en/ip/Chocolate-Fudge/5H8UTUGDLSYU</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/810355c9-08b6-4d39-a976-e8e18536c7b4.ca908274c69d60d71d068fc00e63d013.png" type="image/png" length="0" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/810355c9-08b6-4d39-a976-e8e18536c7b4.ca908274c69d60d71d068fc00e63d013.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/810355c9-08b6-4d39-a976-e8e18536c7b4.ca908274c69d60d71d068fc00e63d013.png" />
+      <description>&lt;p&gt;$8.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/810355c9-08b6-4d39-a976-e8e18536c7b4.ca908274c69d60d71d068fc00e63d013.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-5H8UTUGDLSYU</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Koloko Salted Crispy Squid Pea Crackers Taiwanese Snack 72g - $3.99</title>
+      <link>https://www.walmart.ca/en/ip/Koloko-Salted-Crispy-Squid-Pea-Crackers-Taiwanese-Snack-72g/28OD9FT9B5FR</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/97a34666-2254-446e-9da3-fc35b4767ce4.5df6353f0b1257f453decb3efe4237dc.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/97a34666-2254-446e-9da3-fc35b4767ce4.5df6353f0b1257f453decb3efe4237dc.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/97a34666-2254-446e-9da3-fc35b4767ce4.5df6353f0b1257f453decb3efe4237dc.jpeg" />
+      <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/97a34666-2254-446e-9da3-fc35b4767ce4.5df6353f0b1257f453decb3efe4237dc.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-28OD9FT9B5FR</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Taro Jelly - $3.99</title>
+      <link>https://www.walmart.ca/en/ip/Taro-Jelly/4JKU3CU76ZAQ</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/be91dec7-c80d-4d27-aed5-e792dc12f884.df7fc1ed5db09a6be677a9d0189efcc3.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/be91dec7-c80d-4d27-aed5-e792dc12f884.df7fc1ed5db09a6be677a9d0189efcc3.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/be91dec7-c80d-4d27-aed5-e792dc12f884.df7fc1ed5db09a6be677a9d0189efcc3.jpeg" />
+      <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/be91dec7-c80d-4d27-aed5-e792dc12f884.df7fc1ed5db09a6be677a9d0189efcc3.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-4JKU3CU76ZAQ</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Elan Meditteranean Mix - $5.99</title>
+      <link>https://www.walmart.ca/en/ip/Elan-Meditteranean-Mix/6000197699270</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/1f09850b-ff0c-426d-8c02-a14c41d0f8ce.b9489758822e5ded4d27d8e3550bb5c8.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/1f09850b-ff0c-426d-8c02-a14c41d0f8ce.b9489758822e5ded4d27d8e3550bb5c8.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/1f09850b-ff0c-426d-8c02-a14c41d0f8ce.b9489758822e5ded4d27d8e3550bb5c8.jpeg" />
+      <description>&lt;p&gt;$5.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/1f09850b-ff0c-426d-8c02-a14c41d0f8ce.b9489758822e5ded4d27d8e3550bb5c8.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-4854IA1CL9PV</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Built Puffs Churro - $3.37</title>
+      <link>https://www.walmart.ca/en/ip/Built-Puffs-Churro/6000207640339</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/223b9c56-0f96-4644-aa0e-f7e1451adaaa.f3c8fd90caf75790416aae6b2b158731.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/223b9c56-0f96-4644-aa0e-f7e1451adaaa.f3c8fd90caf75790416aae6b2b158731.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/223b9c56-0f96-4644-aa0e-f7e1451adaaa.f3c8fd90caf75790416aae6b2b158731.jpeg" />
+      <description>&lt;p&gt;$3.37&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/223b9c56-0f96-4644-aa0e-f7e1451adaaa.f3c8fd90caf75790416aae6b2b158731.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-4QVF4L0WPQXZ</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pure Protein Cheezy Crackers Hot N Spicy 30G - $3.47</title>
+      <link>https://www.walmart.ca/en/ip/Pure-Protein-Cheezy-Crackers-Hot-N-Spicy-30G/5NMHJ5OQ4USI</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/887328de-52d1-44b0-b9ac-5cf6d8112f04.00369ccae6146d62d0e7fecb77b8abb3.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/887328de-52d1-44b0-b9ac-5cf6d8112f04.00369ccae6146d62d0e7fecb77b8abb3.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/887328de-52d1-44b0-b9ac-5cf6d8112f04.00369ccae6146d62d0e7fecb77b8abb3.jpeg" />
+      <description>&lt;p&gt;$3.47&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/887328de-52d1-44b0-b9ac-5cf6d8112f04.00369ccae6146d62d0e7fecb77b8abb3.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-5NMHJ5OQ4USI</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Barebells Cookies &amp; Cream Protein Bar - $4.47</title>
+      <link>https://www.walmart.ca/en/ip/Barebells-Cookies-Cream-Protein-Bar/6000208232782</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/56058d3c-72eb-4773-83ff-ec667e7a4cc2.85f030411df7ccb96b4b267645f32f67.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/56058d3c-72eb-4773-83ff-ec667e7a4cc2.85f030411df7ccb96b4b267645f32f67.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/56058d3c-72eb-4773-83ff-ec667e7a4cc2.85f030411df7ccb96b4b267645f32f67.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <description>&lt;p&gt;$4.47&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/56058d3c-72eb-4773-83ff-ec667e7a4cc2.85f030411df7ccb96b4b267645f32f67.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-4WL83V7RDAQC</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Power Crunch Protein Bar Strawberry Creme 40g - $2.97</title>
+      <link>https://www.walmart.ca/en/ip/Power-Crunch-Protein-Bar-Strawberry-Creme-40g/6000208248218</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/51cdad9e-db0b-43cd-a4fe-9bb4e9ebc897.ee19638fdc7017e06680768970ef62a6.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/51cdad9e-db0b-43cd-a4fe-9bb4e9ebc897.ee19638fdc7017e06680768970ef62a6.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/51cdad9e-db0b-43cd-a4fe-9bb4e9ebc897.ee19638fdc7017e06680768970ef62a6.jpeg" />
+      <description>&lt;p&gt;$2.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/51cdad9e-db0b-43cd-a4fe-9bb4e9ebc897.ee19638fdc7017e06680768970ef62a6.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-4Q62BO9NJUMV</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maynard's Fuzzy Peach Blends - $4.99</title>
+      <link>https://www.walmart.ca/en/ip/Maynard-s-Fuzzy-Peach-Blends/5W59W2Q96FUP</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/99abac4e-064d-475d-9594-3700ee1e9d2a.614d5b0db466c9df90e7003b380fee47.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/99abac4e-064d-475d-9594-3700ee1e9d2a.614d5b0db466c9df90e7003b380fee47.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/99abac4e-064d-475d-9594-3700ee1e9d2a.614d5b0db466c9df90e7003b380fee47.jpeg" />
+      <description>&lt;p&gt;$4.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/99abac4e-064d-475d-9594-3700ee1e9d2a.614d5b0db466c9df90e7003b380fee47.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-5W59W2Q96FUP</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oreo Thins No Sugar Added Dark Chocolate Sandwich Cookies 124g - $9.59</title>
+      <link>https://www.walmart.ca/en/ip/Oreo-Thins-No-Sugar-Added-Dark-Chocolate-Sandwich-Cookies-124g/3J669D0LNXRO</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/8404ab04-fd7c-4a97-8bf5-ed34d842c54e.5e1882855d666c7cdc0fcec47d03ca49.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/8404ab04-fd7c-4a97-8bf5-ed34d842c54e.5e1882855d666c7cdc0fcec47d03ca49.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/8404ab04-fd7c-4a97-8bf5-ed34d842c54e.5e1882855d666c7cdc0fcec47d03ca49.jpeg" />
+      <description>&lt;p&gt;$9.59&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/8404ab04-fd7c-4a97-8bf5-ed34d842c54e.5e1882855d666c7cdc0fcec47d03ca49.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-3J669D0LNXRO</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Shu Yang Yang Cucumber Potato Chips 275g Family Size China - $8.59</title>
+      <link>https://www.walmart.ca/en/ip/Shu-Yang-Yang-Cucumber-Potato-Chips-275g-Family-Size-China/25TX8SPLX6YL</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/0766224f-42bc-4506-93e5-6274664ca24d.dc846d1d14f692aa48c138ba0404020b.png" type="image/png" length="0" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/0766224f-42bc-4506-93e5-6274664ca24d.dc846d1d14f692aa48c138ba0404020b.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/0766224f-42bc-4506-93e5-6274664ca24d.dc846d1d14f692aa48c138ba0404020b.png" />
+      <description>&lt;p&gt;$8.59&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/0766224f-42bc-4506-93e5-6274664ca24d.dc846d1d14f692aa48c138ba0404020b.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-25TX8SPLX6YL</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Taza Cookies - Zeera 240Gm - $7.99</title>
+      <link>https://www.walmart.ca/en/ip/Taza-Cookies-Zeera-240Gm/7KA6Q5Q1GJLU</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/c2f6cf7a-2482-4861-ab7f-c1642e7c9170.b1e676ba620190d8b3366858bf50a5bf.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/c2f6cf7a-2482-4861-ab7f-c1642e7c9170.b1e676ba620190d8b3366858bf50a5bf.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/c2f6cf7a-2482-4861-ab7f-c1642e7c9170.b1e676ba620190d8b3366858bf50a5bf.jpeg" />
+      <description>&lt;p&gt;$7.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/c2f6cf7a-2482-4861-ab7f-c1642e7c9170.b1e676ba620190d8b3366858bf50a5bf.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-7KA6Q5Q1GJLU</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Verka Spicy Para-360g, Verka Namak Para-360g, Combo Pack of 2 - $8.75</title>
+      <link>https://www.walmart.ca/en/ip/Verka-Spicy-Para-360g-Verka-Namak-Para-360g-Combo-Pack-of-2/3I4CIRFHJOGW</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/c37c3ed8-70d9-4f85-8cf9-5dda0e7d3e60.278fdea845f88cb0ad520200c4d5b13b.png" type="image/png" length="0" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/c37c3ed8-70d9-4f85-8cf9-5dda0e7d3e60.278fdea845f88cb0ad520200c4d5b13b.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/c37c3ed8-70d9-4f85-8cf9-5dda0e7d3e60.278fdea845f88cb0ad520200c4d5b13b.png" />
+      <description>&lt;p&gt;$8.75&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/c37c3ed8-70d9-4f85-8cf9-5dda0e7d3e60.278fdea845f88cb0ad520200c4d5b13b.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-3I4CIRFHJOGW</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>BIGS Old Bay Seasoned Sunflower Seeds, 5.35-oz. Bag - $6.39</title>
+      <link>https://www.walmart.ca/en/ip/BIGS-Old-Bay-Seasoned-Sunflower-Seeds-5-35-oz-Bag/39H98J84UU85</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/a5653962-ea7f-44bc-ae82-5271b003b10d.183bd62165909edaec19b40544e84b7b.jpeg" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/a5653962-ea7f-44bc-ae82-5271b003b10d.183bd62165909edaec19b40544e84b7b.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/a5653962-ea7f-44bc-ae82-5271b003b10d.183bd62165909edaec19b40544e84b7b.jpeg" />
+      <description>&lt;p&gt;$6.39&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/a5653962-ea7f-44bc-ae82-5271b003b10d.183bd62165909edaec19b40544e84b7b.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-39H98J84UU85</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kasturi Whole Almonds Raw 200g, Unroasted, Unsalted - $9.59</title>
+      <link>https://www.walmart.ca/en/ip/Kasturi-Whole-Almonds-Raw-200g-Unroasted-Unsalted/1B4NUW3KUDGZ</link>
+      <enclosure url="https://i5.walmartimages.ca/asr/d5c7db6b-1164-4b0f-9aa5-723fa9d28dc9.1ab499a1832d42bcc0e014883ec7b81b.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/d5c7db6b-1164-4b0f-9aa5-723fa9d28dc9.1ab499a1832d42bcc0e014883ec7b81b.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/d5c7db6b-1164-4b0f-9aa5-723fa9d28dc9.1ab499a1832d42bcc0e014883ec7b81b.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <description>&lt;p&gt;$9.59&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/d5c7db6b-1164-4b0f-9aa5-723fa9d28dc9.1ab499a1832d42bcc0e014883ec7b81b.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">walmart-snack-1B4NUW3KUDGZ</guid>
+      <pubDate>Thu, 31 Dec 2026 22:01:41 +0000</pubDate>
+    </item>
     <item>
       <title>Kasturi Raw Walnuts Halves 200g, Unsalted Walnut Snack - $9.29</title>
       <link>https://www.walmart.ca/en/ip/Kasturi-Raw-Walnuts-Halves-200g-Unsalted-Walnut-Snack/2HR14ODU32M5</link>
       <enclosure url="https://i5.walmartimages.ca/asr/cb18667d-dcfc-4dcd-880c-0a1f240b828a.ec9a248cff74ac309b4b7e1b9b4c3e54.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/cb18667d-dcfc-4dcd-880c-0a1f240b828a.ec9a248cff74ac309b4b7e1b9b4c3e54.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/cb18667d-dcfc-4dcd-880c-0a1f240b828a.ec9a248cff74ac309b4b7e1b9b4c3e54.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/cb18667d-dcfc-4dcd-880c-0a1f240b828a.ec9a248cff74ac309b4b7e1b9b4c3e54.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/cb18667d-dcfc-4dcd-880c-0a1f240b828a.ec9a248cff74ac309b4b7e1b9b4c3e54.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$9.29&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/cb18667d-dcfc-4dcd-880c-0a1f240b828a.ec9a248cff74ac309b4b7e1b9b4c3e54.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2HR14ODU32M5</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -20,8 +210,8 @@
       <title>Taza Cookies - Eggless Peanut 350Gm - $7.99</title>
       <link>https://www.walmart.ca/en/ip/Taza-Cookies-Eggless-Peanut-350Gm/1EXX1ZR4E5I9</link>
       <enclosure url="https://i5.walmartimages.ca/asr/28e62b8a-75c0-4210-a96c-dc7d985ed422.a3f52de6ddb5d50c0f046994cf795ecf.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/28e62b8a-75c0-4210-a96c-dc7d985ed422.a3f52de6ddb5d50c0f046994cf795ecf.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/28e62b8a-75c0-4210-a96c-dc7d985ed422.a3f52de6ddb5d50c0f046994cf795ecf.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/28e62b8a-75c0-4210-a96c-dc7d985ed422.a3f52de6ddb5d50c0f046994cf795ecf.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/28e62b8a-75c0-4210-a96c-dc7d985ed422.a3f52de6ddb5d50c0f046994cf795ecf.png" />
       <description>&lt;p&gt;$7.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/28e62b8a-75c0-4210-a96c-dc7d985ed422.a3f52de6ddb5d50c0f046994cf795ecf.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-1EXX1ZR4E5I9</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -30,8 +220,8 @@
       <title>BIGS Sunflower Seeds - $6.39</title>
       <link>https://www.walmart.ca/en/ip/BIGS-Sunflower-Seeds/59YDP332TS1T</link>
       <enclosure url="https://i5.walmartimages.ca/asr/e037ee4b-434b-44f3-a911-b73c6499b4af.9d6440627d253424d4d122120bd1b659.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/e037ee4b-434b-44f3-a911-b73c6499b4af.9d6440627d253424d4d122120bd1b659.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/e037ee4b-434b-44f3-a911-b73c6499b4af.9d6440627d253424d4d122120bd1b659.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/e037ee4b-434b-44f3-a911-b73c6499b4af.9d6440627d253424d4d122120bd1b659.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/e037ee4b-434b-44f3-a911-b73c6499b4af.9d6440627d253424d4d122120bd1b659.jpeg" />
       <description>&lt;p&gt;$6.39&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/e037ee4b-434b-44f3-a911-b73c6499b4af.9d6440627d253424d4d122120bd1b659.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-59YDP332TS1T</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -40,8 +230,8 @@
       <title>Sun Fung Chinese Red Dates (Jujube) Seedless in Resealable Pouch 200g - $7.97</title>
       <link>https://www.walmart.ca/en/ip/Sun-Fung-Chinese-Red-Dates-Jujube-Seedless-in-Resealable-Pouch-200g/7A43WQA7IZMG</link>
       <enclosure url="https://i5.walmartimages.ca/asr/2f58d887-8d6d-4b73-b585-6f6edb709622.33687e633a4634a9feab4dd44adfd87f.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/2f58d887-8d6d-4b73-b585-6f6edb709622.33687e633a4634a9feab4dd44adfd87f.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/2f58d887-8d6d-4b73-b585-6f6edb709622.33687e633a4634a9feab4dd44adfd87f.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/2f58d887-8d6d-4b73-b585-6f6edb709622.33687e633a4634a9feab4dd44adfd87f.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/2f58d887-8d6d-4b73-b585-6f6edb709622.33687e633a4634a9feab4dd44adfd87f.png" />
       <description>&lt;p&gt;$7.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/2f58d887-8d6d-4b73-b585-6f6edb709622.33687e633a4634a9feab4dd44adfd87f.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-7A43WQA7IZMG</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -50,8 +240,8 @@
       <title>Quest Protein Chips Sour Cream and Onion - $4.48</title>
       <link>https://www.walmart.ca/en/ip/Quest-Protein-Chips-Sour-Cream-and-Onion/6000208873661</link>
       <enclosure url="https://i5.walmartimages.ca/asr/5b922acf-ff21-4e9a-99c0-a467e318a211.ec09e31e1b029700c20cfcab12e66e7f.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5b922acf-ff21-4e9a-99c0-a467e318a211.ec09e31e1b029700c20cfcab12e66e7f.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/5b922acf-ff21-4e9a-99c0-a467e318a211.ec09e31e1b029700c20cfcab12e66e7f.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5b922acf-ff21-4e9a-99c0-a467e318a211.ec09e31e1b029700c20cfcab12e66e7f.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/5b922acf-ff21-4e9a-99c0-a467e318a211.ec09e31e1b029700c20cfcab12e66e7f.jpeg" />
       <description>&lt;p&gt;$4.48&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/5b922acf-ff21-4e9a-99c0-a467e318a211.ec09e31e1b029700c20cfcab12e66e7f.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2X60ECHIXUOH</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -60,8 +250,8 @@
       <title>Fitbite Tortilla Chips - Black Bean &amp; Corn - $5.09</title>
       <link>https://www.walmart.ca/en/ip/Fitbite-Tortilla-Chips-Black-Bean-Corn/6VRMT9K4UOYT</link>
       <enclosure url="https://i5.walmartimages.ca/asr/f7eea2f0-4189-4dde-9a15-d83bc245d3a2.c07f05afd1520ec60b736195f788d22b.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/f7eea2f0-4189-4dde-9a15-d83bc245d3a2.c07f05afd1520ec60b736195f788d22b.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/f7eea2f0-4189-4dde-9a15-d83bc245d3a2.c07f05afd1520ec60b736195f788d22b.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/f7eea2f0-4189-4dde-9a15-d83bc245d3a2.c07f05afd1520ec60b736195f788d22b.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/f7eea2f0-4189-4dde-9a15-d83bc245d3a2.c07f05afd1520ec60b736195f788d22b.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$5.09&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/f7eea2f0-4189-4dde-9a15-d83bc245d3a2.c07f05afd1520ec60b736195f788d22b.png?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-6VRMT9K4UOYT</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -70,8 +260,8 @@
       <title>Grenade Protein Bar Chocolate Chip Salted Caramel - $3.78</title>
       <link>https://www.walmart.ca/en/ip/Grenade-Protein-Bar-Chocolate-Chip-Salted-Caramel/6000202065294</link>
       <enclosure url="https://i5.walmartimages.ca/asr/6797571f-437f-499c-819e-d87c6fa3bf8d.0d390ca55a437ca63411d0aa6b6771de.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6797571f-437f-499c-819e-d87c6fa3bf8d.0d390ca55a437ca63411d0aa6b6771de.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/6797571f-437f-499c-819e-d87c6fa3bf8d.0d390ca55a437ca63411d0aa6b6771de.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6797571f-437f-499c-819e-d87c6fa3bf8d.0d390ca55a437ca63411d0aa6b6771de.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/6797571f-437f-499c-819e-d87c6fa3bf8d.0d390ca55a437ca63411d0aa6b6771de.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$3.78&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/6797571f-437f-499c-819e-d87c6fa3bf8d.0d390ca55a437ca63411d0aa6b6771de.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-4KMZ8TSZ8IWI</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -80,8 +270,8 @@
       <title>Sana Birthday Cake White Chocolate-style Bar, No Added Sugar 75g - $4.97</title>
       <link>https://www.walmart.ca/en/ip/Sana-Birthday-Cake-White-Chocolate-style-Bar-No-Added-Sugar-75g/2F0XFE8XTCLS</link>
       <enclosure url="https://i5.walmartimages.ca/asr/6536b0e0-753a-4ec1-bcbb-d4cf18e2f888.023087d35bbc04c8eebe97511fab33e3.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6536b0e0-753a-4ec1-bcbb-d4cf18e2f888.023087d35bbc04c8eebe97511fab33e3.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/6536b0e0-753a-4ec1-bcbb-d4cf18e2f888.023087d35bbc04c8eebe97511fab33e3.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6536b0e0-753a-4ec1-bcbb-d4cf18e2f888.023087d35bbc04c8eebe97511fab33e3.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/6536b0e0-753a-4ec1-bcbb-d4cf18e2f888.023087d35bbc04c8eebe97511fab33e3.jpeg" />
       <description>&lt;p&gt;$4.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/6536b0e0-753a-4ec1-bcbb-d4cf18e2f888.023087d35bbc04c8eebe97511fab33e3.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2F0XFE8XTCLS</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -90,8 +280,8 @@
       <title>Lenny &amp; Larrys Fitzels EVERYTHING BAGEL - $4.47</title>
       <link>https://www.walmart.ca/en/ip/Lenny-Larrys-Fitzels-EVERYTHING-BAGEL/4SMWRCZMZOUV</link>
       <enclosure url="https://i5.walmartimages.ca/asr/fbc6e008-fc53-47d4-9ecc-58a14f97075a.5523326fb83525cb8e717390a8dbb171.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fbc6e008-fc53-47d4-9ecc-58a14f97075a.5523326fb83525cb8e717390a8dbb171.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/fbc6e008-fc53-47d4-9ecc-58a14f97075a.5523326fb83525cb8e717390a8dbb171.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fbc6e008-fc53-47d4-9ecc-58a14f97075a.5523326fb83525cb8e717390a8dbb171.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/fbc6e008-fc53-47d4-9ecc-58a14f97075a.5523326fb83525cb8e717390a8dbb171.jpeg" />
       <description>&lt;p&gt;$4.47&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/fbc6e008-fc53-47d4-9ecc-58a14f97075a.5523326fb83525cb8e717390a8dbb171.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-4SMWRCZMZOUV</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -100,8 +290,8 @@
       <title>ONE REESE'S Peanut Butter , Gluten free, 60 g - $3.98</title>
       <link>https://www.walmart.ca/en/ip/ONE-REESE-S-Peanut-Butter-Gluten-free-60-g/6000208253165</link>
       <enclosure url="https://i5.walmartimages.ca/asr/0d44a3b8-7171-4ba8-b9a1-3ac9da9533ee.8740b459b5552cfaab49a3bb4618ec19.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/0d44a3b8-7171-4ba8-b9a1-3ac9da9533ee.8740b459b5552cfaab49a3bb4618ec19.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/0d44a3b8-7171-4ba8-b9a1-3ac9da9533ee.8740b459b5552cfaab49a3bb4618ec19.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/0d44a3b8-7171-4ba8-b9a1-3ac9da9533ee.8740b459b5552cfaab49a3bb4618ec19.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/0d44a3b8-7171-4ba8-b9a1-3ac9da9533ee.8740b459b5552cfaab49a3bb4618ec19.jpeg" />
       <description>&lt;p&gt;$3.98&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/0d44a3b8-7171-4ba8-b9a1-3ac9da9533ee.8740b459b5552cfaab49a3bb4618ec19.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-4MEYBT2Z80DX</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -110,8 +300,8 @@
       <title>Elan Raw Almonds - $8.99</title>
       <link>https://www.walmart.ca/en/ip/Elan-Raw-Almonds/6000197699050</link>
       <enclosure url="https://i5.walmartimages.ca/asr/7ca95f3b-0040-412d-8ccc-027ad280a73d.02ee0c1aca09a7ad304fbf1a63a6c776.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/7ca95f3b-0040-412d-8ccc-027ad280a73d.02ee0c1aca09a7ad304fbf1a63a6c776.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/7ca95f3b-0040-412d-8ccc-027ad280a73d.02ee0c1aca09a7ad304fbf1a63a6c776.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/7ca95f3b-0040-412d-8ccc-027ad280a73d.02ee0c1aca09a7ad304fbf1a63a6c776.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/7ca95f3b-0040-412d-8ccc-027ad280a73d.02ee0c1aca09a7ad304fbf1a63a6c776.jpeg" />
       <description>&lt;p&gt;$8.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/7ca95f3b-0040-412d-8ccc-027ad280a73d.02ee0c1aca09a7ad304fbf1a63a6c776.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-1O9PBDI1TPBT</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -120,8 +310,8 @@
       <title>Jabsons Soya Sticks Magic Masala Namkeen Snack, 180 g - $11.87</title>
       <link>https://www.walmart.ca/en/ip/Jabsons-Soya-Sticks-Magic-Masala-Namkeen-Snack-180-g/498HWHNS2I5J</link>
       <enclosure url="https://i5.walmartimages.ca/asr/abeeee96-b940-470d-814c-6295aff78449.d828a429c3556a498dc0d3a8c2174006.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/abeeee96-b940-470d-814c-6295aff78449.d828a429c3556a498dc0d3a8c2174006.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/abeeee96-b940-470d-814c-6295aff78449.d828a429c3556a498dc0d3a8c2174006.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/abeeee96-b940-470d-814c-6295aff78449.d828a429c3556a498dc0d3a8c2174006.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/abeeee96-b940-470d-814c-6295aff78449.d828a429c3556a498dc0d3a8c2174006.jpeg" />
       <description>&lt;p&gt;$11.87&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/abeeee96-b940-470d-814c-6295aff78449.d828a429c3556a498dc0d3a8c2174006.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-498HWHNS2I5J</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -130,8 +320,8 @@
       <title>Regal Vanilla Wafers, 350g - $8.99</title>
       <link>https://www.walmart.ca/en/ip/Regal-Vanilla-Wafers-350g/1MN6EQKVXCQG</link>
       <enclosure url="https://i5.walmartimages.ca/asr/9736a546-4f3f-40cc-9263-0672e447c3be.b9d0636dd823c4ac77c799083769763e.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/9736a546-4f3f-40cc-9263-0672e447c3be.b9d0636dd823c4ac77c799083769763e.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/9736a546-4f3f-40cc-9263-0672e447c3be.b9d0636dd823c4ac77c799083769763e.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/9736a546-4f3f-40cc-9263-0672e447c3be.b9d0636dd823c4ac77c799083769763e.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/9736a546-4f3f-40cc-9263-0672e447c3be.b9d0636dd823c4ac77c799083769763e.jpeg" />
       <description>&lt;p&gt;$8.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/9736a546-4f3f-40cc-9263-0672e447c3be.b9d0636dd823c4ac77c799083769763e.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-1MN6EQKVXCQG</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -140,8 +330,8 @@
       <title>Rainbow Comets - Freeze Dried Candy - Crunchy &amp; Fruity, 120g - $8.99</title>
       <link>https://www.walmart.ca/en/ip/Rainbow-Comets-Freeze-Dried-Candy-Crunchy-Fruity-120g/7KB1YRUH0F1C</link>
       <enclosure url="https://i5.walmartimages.ca/asr/141e8b65-0c03-4f1b-a463-fbd2bec70e93.2f2e0048557443d95dd29842d1858685.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/141e8b65-0c03-4f1b-a463-fbd2bec70e93.2f2e0048557443d95dd29842d1858685.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/141e8b65-0c03-4f1b-a463-fbd2bec70e93.2f2e0048557443d95dd29842d1858685.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/141e8b65-0c03-4f1b-a463-fbd2bec70e93.2f2e0048557443d95dd29842d1858685.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/141e8b65-0c03-4f1b-a463-fbd2bec70e93.2f2e0048557443d95dd29842d1858685.png" />
       <description>&lt;p&gt;$8.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/141e8b65-0c03-4f1b-a463-fbd2bec70e93.2f2e0048557443d95dd29842d1858685.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-7KB1YRUH0F1C</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -150,8 +340,8 @@
       <title>IndianLife - Snack Mix | Assorted Flavours, 200g - $5.99</title>
       <link>https://www.walmart.ca/en/ip/IndianLife-Snack-Mix-Assorted-Flavours-200g/33H7ZRYN7RW5</link>
       <enclosure url="https://i5.walmartimages.ca/asr/209e2e0c-726b-4d1c-a448-16d1c06981ac.36d1c9db2de6c996d146bac66ef23c9b.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/209e2e0c-726b-4d1c-a448-16d1c06981ac.36d1c9db2de6c996d146bac66ef23c9b.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/209e2e0c-726b-4d1c-a448-16d1c06981ac.36d1c9db2de6c996d146bac66ef23c9b.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/209e2e0c-726b-4d1c-a448-16d1c06981ac.36d1c9db2de6c996d146bac66ef23c9b.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/209e2e0c-726b-4d1c-a448-16d1c06981ac.36d1c9db2de6c996d146bac66ef23c9b.jpeg" />
       <description>&lt;p&gt;$5.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/209e2e0c-726b-4d1c-a448-16d1c06981ac.36d1c9db2de6c996d146bac66ef23c9b.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-33H7ZRYN7RW5</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -160,8 +350,8 @@
       <title>Built Puffs Coconut Marshmallow - $3.77</title>
       <link>https://www.walmart.ca/en/ip/Built-Puffs-Coconut-Marshmallow/6000207644089</link>
       <enclosure url="https://i5.walmartimages.ca/asr/6ea83b6b-59ac-4262-a6f0-9be4b33bafe9.2420df3055fb37b011d8329ce6c85154.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6ea83b6b-59ac-4262-a6f0-9be4b33bafe9.2420df3055fb37b011d8329ce6c85154.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/6ea83b6b-59ac-4262-a6f0-9be4b33bafe9.2420df3055fb37b011d8329ce6c85154.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6ea83b6b-59ac-4262-a6f0-9be4b33bafe9.2420df3055fb37b011d8329ce6c85154.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/6ea83b6b-59ac-4262-a6f0-9be4b33bafe9.2420df3055fb37b011d8329ce6c85154.jpeg" />
       <description>&lt;p&gt;$3.77&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/6ea83b6b-59ac-4262-a6f0-9be4b33bafe9.2420df3055fb37b011d8329ce6c85154.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-0W8ZB49P07KU</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -170,8 +360,8 @@
       <title>Nestle Kit Kat Japan Gold Salted Caramel Mini Bars 104g 9 Pack - $10.59</title>
       <link>https://www.walmart.ca/en/ip/Nestle-Kit-Kat-Japan-Gold-Salted-Caramel-Mini-Bars-104g-9-Pack/3RCU2X78799Z</link>
       <enclosure url="https://i5.walmartimages.ca/asr/c42bfa2a-7811-498b-9289-695e3ea0029d.2876bb64baa0ceacd650e85c1bfa11a8.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/c42bfa2a-7811-498b-9289-695e3ea0029d.2876bb64baa0ceacd650e85c1bfa11a8.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/c42bfa2a-7811-498b-9289-695e3ea0029d.2876bb64baa0ceacd650e85c1bfa11a8.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/c42bfa2a-7811-498b-9289-695e3ea0029d.2876bb64baa0ceacd650e85c1bfa11a8.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/c42bfa2a-7811-498b-9289-695e3ea0029d.2876bb64baa0ceacd650e85c1bfa11a8.jpeg" />
       <description>&lt;p&gt;$10.59&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/c42bfa2a-7811-498b-9289-695e3ea0029d.2876bb64baa0ceacd650e85c1bfa11a8.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-3RCU2X78799Z</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -180,8 +370,8 @@
       <title>Regal Snack Cakes - Milk Cake, 250g - $7.99</title>
       <link>https://www.walmart.ca/en/ip/Regal-Snack-Cakes-Milk-Cake-250g/3193LD8UC951</link>
       <enclosure url="https://i5.walmartimages.ca/asr/3e907173-32c4-4bc8-997f-59f7d8aedc28.92a5d52f0779c341b0bc83f86f75250a.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/3e907173-32c4-4bc8-997f-59f7d8aedc28.92a5d52f0779c341b0bc83f86f75250a.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/3e907173-32c4-4bc8-997f-59f7d8aedc28.92a5d52f0779c341b0bc83f86f75250a.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/3e907173-32c4-4bc8-997f-59f7d8aedc28.92a5d52f0779c341b0bc83f86f75250a.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/3e907173-32c4-4bc8-997f-59f7d8aedc28.92a5d52f0779c341b0bc83f86f75250a.jpeg" />
       <description>&lt;p&gt;$7.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/3e907173-32c4-4bc8-997f-59f7d8aedc28.92a5d52f0779c341b0bc83f86f75250a.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-3193LD8UC951</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -190,8 +380,8 @@
       <title>Cottage Country Black Licorice Sticks 495g Tub Approx 55 Pieces - $11.99</title>
       <link>https://www.walmart.ca/en/ip/Cottage-Country-Black-Licorice-Sticks-495g-Tub-Approx-55-Pieces/3IKNNBLNKNON</link>
       <enclosure url="https://i5.walmartimages.ca/asr/22643bdc-27b4-4a55-a6a0-8bf7ccd1ffea.1e05ca02905e6d2280743339ed83d2ad.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/22643bdc-27b4-4a55-a6a0-8bf7ccd1ffea.1e05ca02905e6d2280743339ed83d2ad.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/22643bdc-27b4-4a55-a6a0-8bf7ccd1ffea.1e05ca02905e6d2280743339ed83d2ad.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/22643bdc-27b4-4a55-a6a0-8bf7ccd1ffea.1e05ca02905e6d2280743339ed83d2ad.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/22643bdc-27b4-4a55-a6a0-8bf7ccd1ffea.1e05ca02905e6d2280743339ed83d2ad.png" />
       <description>&lt;p&gt;$11.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/22643bdc-27b4-4a55-a6a0-8bf7ccd1ffea.1e05ca02905e6d2280743339ed83d2ad.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-3IKNNBLNKNON</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -200,8 +390,8 @@
       <title>INSERT EASTER EGG 1/2 LB WHITE 10 PC - $3.99</title>
       <link>https://www.walmart.ca/en/ip/INSERT-EASTER-EGG-1-2-LB-WHITE-10-PC/1Q1C5D2J5HLT</link>
       <enclosure url="https://i5.walmartimages.ca/asr/a9cf60b5-22e7-4176-98ad-656a0e52c09e.6989bd7997ad36ae6c4b543363598306.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/a9cf60b5-22e7-4176-98ad-656a0e52c09e.6989bd7997ad36ae6c4b543363598306.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/a9cf60b5-22e7-4176-98ad-656a0e52c09e.6989bd7997ad36ae6c4b543363598306.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/a9cf60b5-22e7-4176-98ad-656a0e52c09e.6989bd7997ad36ae6c4b543363598306.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/a9cf60b5-22e7-4176-98ad-656a0e52c09e.6989bd7997ad36ae6c4b543363598306.jpeg" />
       <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/a9cf60b5-22e7-4176-98ad-656a0e52c09e.6989bd7997ad36ae6c4b543363598306.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-1Q1C5D2J5HLT</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -210,8 +400,8 @@
       <title>Fitbite Plantain Chips - Ripe Plain - $5.09</title>
       <link>https://www.walmart.ca/en/ip/Fitbite-Plantain-Chips-Ripe-Plain/40NOEQFGW43C</link>
       <enclosure url="https://i5.walmartimages.ca/asr/cc4c0635-d73a-481e-804c-99824c9319a6.a2341603a43ca8ba2be0b72585ef4d21.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/cc4c0635-d73a-481e-804c-99824c9319a6.a2341603a43ca8ba2be0b72585ef4d21.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/cc4c0635-d73a-481e-804c-99824c9319a6.a2341603a43ca8ba2be0b72585ef4d21.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/cc4c0635-d73a-481e-804c-99824c9319a6.a2341603a43ca8ba2be0b72585ef4d21.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/cc4c0635-d73a-481e-804c-99824c9319a6.a2341603a43ca8ba2be0b72585ef4d21.png?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$5.09&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/cc4c0635-d73a-481e-804c-99824c9319a6.a2341603a43ca8ba2be0b72585ef4d21.png?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-40NOEQFGW43C</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -220,8 +410,8 @@
       <title>Nestle Japan Kit Kat Strawberry White Chocolate 10 Mini Bars 113g - $10.59</title>
       <link>https://www.walmart.ca/en/ip/Nestle-Japan-Kit-Kat-Strawberry-White-Chocolate-10-Mini-Bars-113g/29OYNEZQ93LT</link>
       <enclosure url="https://i5.walmartimages.ca/asr/64c4cd8a-51e1-4de6-9eec-bec752b32ccd.bcf8a7f14069dd1b865e8e8493f3759f.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/64c4cd8a-51e1-4de6-9eec-bec752b32ccd.bcf8a7f14069dd1b865e8e8493f3759f.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/64c4cd8a-51e1-4de6-9eec-bec752b32ccd.bcf8a7f14069dd1b865e8e8493f3759f.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/64c4cd8a-51e1-4de6-9eec-bec752b32ccd.bcf8a7f14069dd1b865e8e8493f3759f.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/64c4cd8a-51e1-4de6-9eec-bec752b32ccd.bcf8a7f14069dd1b865e8e8493f3759f.jpeg" />
       <description>&lt;p&gt;$10.59&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/64c4cd8a-51e1-4de6-9eec-bec752b32ccd.bcf8a7f14069dd1b865e8e8493f3759f.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-29OYNEZQ93LT</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -230,8 +420,8 @@
       <title>Elan Sunflower Seeds - $3.79</title>
       <link>https://www.walmart.ca/en/ip/Elan-Sunflower-Seeds/6000197698218</link>
       <enclosure url="https://i5.walmartimages.ca/asr/d2e7b9cc-a972-40ca-9fda-8b4966b4c205.e7ac8c8e77e2a4e7015f05e6287a269c.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/d2e7b9cc-a972-40ca-9fda-8b4966b4c205.e7ac8c8e77e2a4e7015f05e6287a269c.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/d2e7b9cc-a972-40ca-9fda-8b4966b4c205.e7ac8c8e77e2a4e7015f05e6287a269c.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/d2e7b9cc-a972-40ca-9fda-8b4966b4c205.e7ac8c8e77e2a4e7015f05e6287a269c.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/d2e7b9cc-a972-40ca-9fda-8b4966b4c205.e7ac8c8e77e2a4e7015f05e6287a269c.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$3.79&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/d2e7b9cc-a972-40ca-9fda-8b4966b4c205.e7ac8c8e77e2a4e7015f05e6287a269c.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-6VDYKTCKBUMX</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -240,8 +430,8 @@
       <title>Indianlife Chips Masala 170g -Vegan and Non-GMO - $7.99</title>
       <link>https://www.walmart.ca/en/ip/Indianlife-Chips-Masala-170g-Vegan-and-Non-GMO/2JNPU1B8RRGH</link>
       <enclosure url="https://i5.walmartimages.ca/asr/24657048-ca75-4a84-bace-c6bb08fe0c04.aa12c15254ce1bf82f920a6bc87a0a6f.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/24657048-ca75-4a84-bace-c6bb08fe0c04.aa12c15254ce1bf82f920a6bc87a0a6f.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/24657048-ca75-4a84-bace-c6bb08fe0c04.aa12c15254ce1bf82f920a6bc87a0a6f.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/24657048-ca75-4a84-bace-c6bb08fe0c04.aa12c15254ce1bf82f920a6bc87a0a6f.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/24657048-ca75-4a84-bace-c6bb08fe0c04.aa12c15254ce1bf82f920a6bc87a0a6f.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$7.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/24657048-ca75-4a84-bace-c6bb08fe0c04.aa12c15254ce1bf82f920a6bc87a0a6f.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2JNPU1B8RRGH</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -250,8 +440,8 @@
       <title>Taza Cookies - Eggless Cashew 350Gm - $6.99</title>
       <link>https://www.walmart.ca/en/ip/Taza-Cookies-Eggless-Cashew-350Gm/40998GSW5W3C</link>
       <enclosure url="https://i5.walmartimages.ca/asr/423be7a8-4728-4680-b1f8-83c1cb868c04.f648e550dc1bfaa02e4345b4934ff55b.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/423be7a8-4728-4680-b1f8-83c1cb868c04.f648e550dc1bfaa02e4345b4934ff55b.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/423be7a8-4728-4680-b1f8-83c1cb868c04.f648e550dc1bfaa02e4345b4934ff55b.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/423be7a8-4728-4680-b1f8-83c1cb868c04.f648e550dc1bfaa02e4345b4934ff55b.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/423be7a8-4728-4680-b1f8-83c1cb868c04.f648e550dc1bfaa02e4345b4934ff55b.png" />
       <description>&lt;p&gt;$6.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/423be7a8-4728-4680-b1f8-83c1cb868c04.f648e550dc1bfaa02e4345b4934ff55b.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-40998GSW5W3C</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -260,8 +450,8 @@
       <title>Magic Dough Original Coconut Macaroons – Gluten Free Crispy Snack, 300g - $9.97</title>
       <link>https://www.walmart.ca/en/ip/Magic-Dough-Original-Coconut-Macaroons-Gluten-Free-Crispy-Snack-300g/0Y9GPIK09UE8</link>
       <enclosure url="https://i5.walmartimages.ca/asr/e95afcfd-5782-412a-bd8b-eb3b9efa6aca.c8765eb6a070a554949a8911a7423b95.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/e95afcfd-5782-412a-bd8b-eb3b9efa6aca.c8765eb6a070a554949a8911a7423b95.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/e95afcfd-5782-412a-bd8b-eb3b9efa6aca.c8765eb6a070a554949a8911a7423b95.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/e95afcfd-5782-412a-bd8b-eb3b9efa6aca.c8765eb6a070a554949a8911a7423b95.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/e95afcfd-5782-412a-bd8b-eb3b9efa6aca.c8765eb6a070a554949a8911a7423b95.png" />
       <description>&lt;p&gt;$9.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/e95afcfd-5782-412a-bd8b-eb3b9efa6aca.c8765eb6a070a554949a8911a7423b95.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-0Y9GPIK09UE8</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -270,8 +460,8 @@
       <title>Rani Aam Papad (Mango Fruit Snack) Green Mango with Spice Mix 5.25oz (150g) ~ All Natural | Vegan | Gluten Friendly | Kosher | Indian Origin &amp; Taste - $11.99</title>
       <link>https://www.walmart.ca/en/ip/Rani-Aam-Papad-Mango-Fruit-Snack-Green-Mango-with-Spice-Mix-5-25oz-150g-All-Natural-Vegan-Gluten-Friendly-Kosher-Indian-Origin-Taste/1ABUG3NW47TR</link>
       <enclosure url="https://i5.walmartimages.ca/asr/8dce07be-41a2-485a-a7a6-59da47325fbe.446684493c1961002599fa493cd6a146.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/8dce07be-41a2-485a-a7a6-59da47325fbe.446684493c1961002599fa493cd6a146.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/8dce07be-41a2-485a-a7a6-59da47325fbe.446684493c1961002599fa493cd6a146.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/8dce07be-41a2-485a-a7a6-59da47325fbe.446684493c1961002599fa493cd6a146.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/8dce07be-41a2-485a-a7a6-59da47325fbe.446684493c1961002599fa493cd6a146.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$11.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/8dce07be-41a2-485a-a7a6-59da47325fbe.446684493c1961002599fa493cd6a146.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-1ABUG3NW47TR</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -280,8 +470,8 @@
       <title>Quest Soft and Chewy Chocolate Chip Protein Cookie - $5.48</title>
       <link>https://www.walmart.ca/en/ip/Quest-Soft-and-Chewy-Chocolate-Chip-Protein-Cookie/4UTSG26YK2Y6</link>
       <enclosure url="https://i5.walmartimages.ca/asr/5c61b8ac-9495-4166-aba3-82d303af75ac.7022828f7682b6206d806b5239008372.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5c61b8ac-9495-4166-aba3-82d303af75ac.7022828f7682b6206d806b5239008372.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/5c61b8ac-9495-4166-aba3-82d303af75ac.7022828f7682b6206d806b5239008372.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5c61b8ac-9495-4166-aba3-82d303af75ac.7022828f7682b6206d806b5239008372.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/5c61b8ac-9495-4166-aba3-82d303af75ac.7022828f7682b6206d806b5239008372.jpeg" />
       <description>&lt;p&gt;$5.48&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/5c61b8ac-9495-4166-aba3-82d303af75ac.7022828f7682b6206d806b5239008372.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-4UTSG26YK2Y6</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -290,8 +480,8 @@
       <title>PUR Jumbo SOURZ Gum, Blue Raspberry, Watermelon, Aspartame Free, Sugar Free &amp; 100% Xylitol Chewing Gum, 20 Pieces, Pack of 3 - $10.99</title>
       <link>https://www.walmart.ca/en/ip/PUR-Jumbo-SOURZ-Gum-Blue-Raspberry-Watermelon-Aspartame-Free-Sugar-Free-100-Xylitol-Chewing-Gum-20-Pieces-Pack-of-3/5LG907C0BPCY</link>
       <enclosure url="https://i5.walmartimages.ca/asr/fae24e3a-5db7-4500-86f0-7be5ff94ee76.a48c424914c83ec6ae2a054121d17a0b.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fae24e3a-5db7-4500-86f0-7be5ff94ee76.a48c424914c83ec6ae2a054121d17a0b.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/fae24e3a-5db7-4500-86f0-7be5ff94ee76.a48c424914c83ec6ae2a054121d17a0b.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fae24e3a-5db7-4500-86f0-7be5ff94ee76.a48c424914c83ec6ae2a054121d17a0b.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/fae24e3a-5db7-4500-86f0-7be5ff94ee76.a48c424914c83ec6ae2a054121d17a0b.jpeg" />
       <description>&lt;p&gt;$10.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/fae24e3a-5db7-4500-86f0-7be5ff94ee76.a48c424914c83ec6ae2a054121d17a0b.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-5LG907C0BPCY</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -300,8 +490,8 @@
       <title>Salt &amp; Vinegar Potato Chips, cooked in Grass-Fed Beef Tallow, 128 grams - $7.99</title>
       <link>https://www.walmart.ca/en/ip/Salt-Vinegar-Potato-Chips-cooked-in-Grass-Fed-Beef-Tallow-128-grams/2LCJAH3FWY8X</link>
       <enclosure url="https://i5.walmartimages.ca/asr/48085b00-6f27-4eb3-bcd7-f7e8f0eda992.c377d6acef47274b53c0bf20050baf06.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/48085b00-6f27-4eb3-bcd7-f7e8f0eda992.c377d6acef47274b53c0bf20050baf06.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/48085b00-6f27-4eb3-bcd7-f7e8f0eda992.c377d6acef47274b53c0bf20050baf06.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/48085b00-6f27-4eb3-bcd7-f7e8f0eda992.c377d6acef47274b53c0bf20050baf06.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/48085b00-6f27-4eb3-bcd7-f7e8f0eda992.c377d6acef47274b53c0bf20050baf06.png" />
       <description>&lt;p&gt;$7.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/48085b00-6f27-4eb3-bcd7-f7e8f0eda992.c377d6acef47274b53c0bf20050baf06.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2LCJAH3FWY8X</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -310,8 +500,8 @@
       <title>Kehar Roasted Chickpeas - Chilli Lemon, 350g - $11.99</title>
       <link>https://www.walmart.ca/en/ip/Kehar-Roasted-Chickpeas-Chilli-Lemon-350g/19HO06BQ6THW</link>
       <enclosure url="https://i5.walmartimages.ca/asr/e77869e6-40a6-486d-b0c7-f672d739e42a.5d489012ba56254d41c277d3737439c4.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/e77869e6-40a6-486d-b0c7-f672d739e42a.5d489012ba56254d41c277d3737439c4.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/e77869e6-40a6-486d-b0c7-f672d739e42a.5d489012ba56254d41c277d3737439c4.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/e77869e6-40a6-486d-b0c7-f672d739e42a.5d489012ba56254d41c277d3737439c4.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/e77869e6-40a6-486d-b0c7-f672d739e42a.5d489012ba56254d41c277d3737439c4.jpeg" />
       <description>&lt;p&gt;$11.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/e77869e6-40a6-486d-b0c7-f672d739e42a.5d489012ba56254d41c277d3737439c4.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-19HO06BQ6THW</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -320,8 +510,8 @@
       <title>Taza Cookies - Special 240Gm - $7.99</title>
       <link>https://www.walmart.ca/en/ip/Taza-Cookies-Special-240Gm/4VMAQ6HYKGSL</link>
       <enclosure url="https://i5.walmartimages.ca/asr/6c1314a1-5956-4fb2-9969-7763408e71e9.8bed6f5f96349aa9b715f3b260425598.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6c1314a1-5956-4fb2-9969-7763408e71e9.8bed6f5f96349aa9b715f3b260425598.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/6c1314a1-5956-4fb2-9969-7763408e71e9.8bed6f5f96349aa9b715f3b260425598.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6c1314a1-5956-4fb2-9969-7763408e71e9.8bed6f5f96349aa9b715f3b260425598.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/6c1314a1-5956-4fb2-9969-7763408e71e9.8bed6f5f96349aa9b715f3b260425598.jpeg" />
       <description>&lt;p&gt;$7.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/6c1314a1-5956-4fb2-9969-7763408e71e9.8bed6f5f96349aa9b715f3b260425598.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-4VMAQ6HYKGSL</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -330,8 +520,8 @@
       <title>GGE Taiwan Tempura Wheat Crackers 80g Crispy Savoury Snack Pack - $3.99</title>
       <link>https://www.walmart.ca/en/ip/GGE-Taiwan-Tempura-Wheat-Crackers-80g-Crispy-Savoury-Snack-Pack/5MVM33H1DWOY</link>
       <enclosure url="https://i5.walmartimages.ca/asr/9241a1b9-87ee-486b-90c7-ca3e8dd1935f.451378d3081a8fbb97c104b2fbd719d7.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/9241a1b9-87ee-486b-90c7-ca3e8dd1935f.451378d3081a8fbb97c104b2fbd719d7.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/9241a1b9-87ee-486b-90c7-ca3e8dd1935f.451378d3081a8fbb97c104b2fbd719d7.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/9241a1b9-87ee-486b-90c7-ca3e8dd1935f.451378d3081a8fbb97c104b2fbd719d7.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/9241a1b9-87ee-486b-90c7-ca3e8dd1935f.451378d3081a8fbb97c104b2fbd719d7.png" />
       <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/9241a1b9-87ee-486b-90c7-ca3e8dd1935f.451378d3081a8fbb97c104b2fbd719d7.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-5MVM33H1DWOY</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -340,8 +530,8 @@
       <title>Elan Goji Berries - $8.99</title>
       <link>https://www.walmart.ca/en/ip/Elan-Goji-Berries/6000197699238</link>
       <enclosure url="https://i5.walmartimages.ca/asr/8ad920d1-38c9-4450-b9db-6b5aaded7206.7de995dfc5380292e988ee405475ba41.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/8ad920d1-38c9-4450-b9db-6b5aaded7206.7de995dfc5380292e988ee405475ba41.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/8ad920d1-38c9-4450-b9db-6b5aaded7206.7de995dfc5380292e988ee405475ba41.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/8ad920d1-38c9-4450-b9db-6b5aaded7206.7de995dfc5380292e988ee405475ba41.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/8ad920d1-38c9-4450-b9db-6b5aaded7206.7de995dfc5380292e988ee405475ba41.jpeg" />
       <description>&lt;p&gt;$8.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/8ad920d1-38c9-4450-b9db-6b5aaded7206.7de995dfc5380292e988ee405475ba41.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-654R0YZAZX9D</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -350,8 +540,8 @@
       <title>Amos Peelerz Pineapple Peelable Gummy 85g - $3.99</title>
       <link>https://www.walmart.ca/en/ip/Amos-Peelerz-Pineapple-Peelable-Gummy-85g/1IUA3LAK3388</link>
       <enclosure url="https://i5.walmartimages.ca/asr/bbc54027-cd8d-48b4-ac0d-a914be9c4f69.619e36864284a30eab3e13144c24928c.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/bbc54027-cd8d-48b4-ac0d-a914be9c4f69.619e36864284a30eab3e13144c24928c.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/bbc54027-cd8d-48b4-ac0d-a914be9c4f69.619e36864284a30eab3e13144c24928c.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/bbc54027-cd8d-48b4-ac0d-a914be9c4f69.619e36864284a30eab3e13144c24928c.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/bbc54027-cd8d-48b4-ac0d-a914be9c4f69.619e36864284a30eab3e13144c24928c.jpeg" />
       <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/bbc54027-cd8d-48b4-ac0d-a914be9c4f69.619e36864284a30eab3e13144c24928c.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-1IUA3LAK3388</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -360,8 +550,8 @@
       <title>Sana Milk Chocolate-style Bar, No Added Sugar 75g - $4.97</title>
       <link>https://www.walmart.ca/en/ip/Sana-Milk-Chocolate-style-Bar-No-Added-Sugar-75g/514G5RLCTFK1</link>
       <enclosure url="https://i5.walmartimages.ca/asr/3ec09263-5909-4f4c-9df3-16f133228bdd.6cc8e37edfc9a9d86e80c2eeb71ae3cb.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/3ec09263-5909-4f4c-9df3-16f133228bdd.6cc8e37edfc9a9d86e80c2eeb71ae3cb.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/3ec09263-5909-4f4c-9df3-16f133228bdd.6cc8e37edfc9a9d86e80c2eeb71ae3cb.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/3ec09263-5909-4f4c-9df3-16f133228bdd.6cc8e37edfc9a9d86e80c2eeb71ae3cb.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/3ec09263-5909-4f4c-9df3-16f133228bdd.6cc8e37edfc9a9d86e80c2eeb71ae3cb.jpeg" />
       <description>&lt;p&gt;$4.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/3ec09263-5909-4f4c-9df3-16f133228bdd.6cc8e37edfc9a9d86e80c2eeb71ae3cb.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-514G5RLCTFK1</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -370,8 +560,8 @@
       <title>Quest Tortilla Style Protein Chips Chili Lime - $4.48</title>
       <link>https://www.walmart.ca/en/ip/Quest-Tortilla-Style-Protein-Chips-Chili-Lime/6000200319807</link>
       <enclosure url="https://i5.walmartimages.ca/asr/b08763a0-239d-429f-9242-732d2795b805.8cb060f961e3506813372301e988ead8.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/b08763a0-239d-429f-9242-732d2795b805.8cb060f961e3506813372301e988ead8.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/b08763a0-239d-429f-9242-732d2795b805.8cb060f961e3506813372301e988ead8.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/b08763a0-239d-429f-9242-732d2795b805.8cb060f961e3506813372301e988ead8.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/b08763a0-239d-429f-9242-732d2795b805.8cb060f961e3506813372301e988ead8.jpeg" />
       <description>&lt;p&gt;$4.48&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/b08763a0-239d-429f-9242-732d2795b805.8cb060f961e3506813372301e988ead8.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-3LO8HM6SFMZU</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -380,8 +570,8 @@
       <title>Nestle Kit Kat Japan Spider Man New York Cheesecake 104g 9 Mini Bars - $10.59</title>
       <link>https://www.walmart.ca/en/ip/Nestle-Kit-Kat-Japan-Spider-Man-New-York-Cheesecake-104g-9-Mini-Bars/7K7XRR3630N5</link>
       <enclosure url="https://i5.walmartimages.ca/asr/4aedebd5-0ce2-47a3-b19e-bdaf8db218b8.da212b12b9aa94eaec45877db7c36c1d.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/4aedebd5-0ce2-47a3-b19e-bdaf8db218b8.da212b12b9aa94eaec45877db7c36c1d.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/4aedebd5-0ce2-47a3-b19e-bdaf8db218b8.da212b12b9aa94eaec45877db7c36c1d.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/4aedebd5-0ce2-47a3-b19e-bdaf8db218b8.da212b12b9aa94eaec45877db7c36c1d.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/4aedebd5-0ce2-47a3-b19e-bdaf8db218b8.da212b12b9aa94eaec45877db7c36c1d.jpeg" />
       <description>&lt;p&gt;$10.59&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/4aedebd5-0ce2-47a3-b19e-bdaf8db218b8.da212b12b9aa94eaec45877db7c36c1d.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-7K7XRR3630N5</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -390,8 +580,8 @@
       <title>Golden Cashews Roasted Salted Cashews, 440 g - $9.97</title>
       <link>https://www.walmart.ca/en/ip/Golden-Cashews-Roasted-Salted-Cashews-440-g/6HRWYHJXYD60</link>
       <enclosure url="https://i5.walmartimages.ca/asr/587ce91f-cf81-4a9f-b0b2-add5b5fedc7f.9fe8cb0f80c42a14cdc04f8f81353b23.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/587ce91f-cf81-4a9f-b0b2-add5b5fedc7f.9fe8cb0f80c42a14cdc04f8f81353b23.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/587ce91f-cf81-4a9f-b0b2-add5b5fedc7f.9fe8cb0f80c42a14cdc04f8f81353b23.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/587ce91f-cf81-4a9f-b0b2-add5b5fedc7f.9fe8cb0f80c42a14cdc04f8f81353b23.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/587ce91f-cf81-4a9f-b0b2-add5b5fedc7f.9fe8cb0f80c42a14cdc04f8f81353b23.jpeg" />
       <description>&lt;p&gt;$9.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/587ce91f-cf81-4a9f-b0b2-add5b5fedc7f.9fe8cb0f80c42a14cdc04f8f81353b23.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-6HRWYHJXYD60</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -400,8 +590,8 @@
       <title>GGE Chocolate Baked Rice Rings Snack Crispy Taiwanese Treat 45g - $3.99</title>
       <link>https://www.walmart.ca/en/ip/GGE-Chocolate-Baked-Rice-Rings-Snack-Crispy-Taiwanese-Treat-45g/0RSZQ5A2U8YM</link>
       <enclosure url="https://i5.walmartimages.ca/asr/9a3587dc-a5ac-4a3e-a037-e18dd8ae85c3.9fa3276b8b01ec74a478e77d33dcf4b8.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/9a3587dc-a5ac-4a3e-a037-e18dd8ae85c3.9fa3276b8b01ec74a478e77d33dcf4b8.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/9a3587dc-a5ac-4a3e-a037-e18dd8ae85c3.9fa3276b8b01ec74a478e77d33dcf4b8.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/9a3587dc-a5ac-4a3e-a037-e18dd8ae85c3.9fa3276b8b01ec74a478e77d33dcf4b8.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/9a3587dc-a5ac-4a3e-a037-e18dd8ae85c3.9fa3276b8b01ec74a478e77d33dcf4b8.jpeg" />
       <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/9a3587dc-a5ac-4a3e-a037-e18dd8ae85c3.9fa3276b8b01ec74a478e77d33dcf4b8.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-0RSZQ5A2U8YM</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -410,8 +600,8 @@
       <title>Quest Protein Chips BBQ Flavour | 32g - $4.48</title>
       <link>https://www.walmart.ca/en/ip/Quest-Protein-Chips-BBQ-Flavour-32g/6000207643498</link>
       <enclosure url="https://i5.walmartimages.ca/asr/6a4f4f7a-b352-439b-9a1f-bd3581f25873.495cdb55d42df43d9e2242767ea31fb6.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6a4f4f7a-b352-439b-9a1f-bd3581f25873.495cdb55d42df43d9e2242767ea31fb6.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/6a4f4f7a-b352-439b-9a1f-bd3581f25873.495cdb55d42df43d9e2242767ea31fb6.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6a4f4f7a-b352-439b-9a1f-bd3581f25873.495cdb55d42df43d9e2242767ea31fb6.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/6a4f4f7a-b352-439b-9a1f-bd3581f25873.495cdb55d42df43d9e2242767ea31fb6.jpeg" />
       <description>&lt;p&gt;$4.48&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/6a4f4f7a-b352-439b-9a1f-bd3581f25873.495cdb55d42df43d9e2242767ea31fb6.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-6PYIKFMUXT2G</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -420,8 +610,8 @@
       <title>Verka Tamarind Block - 400g, Pack Of 2 - $6.09</title>
       <link>https://www.walmart.ca/en/ip/Verka-Tamarind-Block-400g-Pack-Of-2/7545QX2CY5L0</link>
       <enclosure url="https://i5.walmartimages.ca/asr/afa21b70-5912-4c5e-be9f-23f113b0f2a6.71650af4df40b310b169bf64706c204f.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/afa21b70-5912-4c5e-be9f-23f113b0f2a6.71650af4df40b310b169bf64706c204f.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/afa21b70-5912-4c5e-be9f-23f113b0f2a6.71650af4df40b310b169bf64706c204f.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/afa21b70-5912-4c5e-be9f-23f113b0f2a6.71650af4df40b310b169bf64706c204f.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/afa21b70-5912-4c5e-be9f-23f113b0f2a6.71650af4df40b310b169bf64706c204f.png" />
       <description>&lt;p&gt;$6.09&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/afa21b70-5912-4c5e-be9f-23f113b0f2a6.71650af4df40b310b169bf64706c204f.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-7545QX2CY5L0</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -430,8 +620,8 @@
       <title>DIESEL New Zealand Protein Bar, Cookies n' Cream 50g/bar - $3.97</title>
       <link>https://www.walmart.ca/en/ip/DIESEL-New-Zealand-Protein-Bar-Cookies-n-Cream-50g-bar/6000208244097</link>
       <enclosure url="https://i5.walmartimages.ca/asr/6b9e7d97-f3bc-4d5f-818d-b4ac45515f96.765b41dcfb19b471dbff73d3e11de1b4.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6b9e7d97-f3bc-4d5f-818d-b4ac45515f96.765b41dcfb19b471dbff73d3e11de1b4.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/6b9e7d97-f3bc-4d5f-818d-b4ac45515f96.765b41dcfb19b471dbff73d3e11de1b4.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/6b9e7d97-f3bc-4d5f-818d-b4ac45515f96.765b41dcfb19b471dbff73d3e11de1b4.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/6b9e7d97-f3bc-4d5f-818d-b4ac45515f96.765b41dcfb19b471dbff73d3e11de1b4.jpeg" />
       <description>&lt;p&gt;$3.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/6b9e7d97-f3bc-4d5f-818d-b4ac45515f96.765b41dcfb19b471dbff73d3e11de1b4.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2WLPO1THHLIH</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -440,8 +630,8 @@
       <title>Bean Bites | Spicy Crackle Lentil Crisp 3.53 oz (100 g) | Mini Poppadom Snack | Round Crunchy Crisps | Mild Spicy | Heat in Oven (Up to 60 secs) | Plant Based Protein by Pride of India - $10.99</title>
       <link>https://www.walmart.ca/en/ip/Bean-Bites-Spicy-Crackle-Lentil-Crisp-3-53-oz-100-g-Mini-Poppadom-Snack-Round-Crunchy-Crisps-Mild-Heat-Oven-Up-60-secs-Plant-Based-Protein-Pride-Indi/2PR5G5TT78FC</link>
       <enclosure url="https://i5.walmartimages.ca/asr/e20b7571-bacb-4807-9f7d-0ec28255622c.fd301526f54fd69cb494edb6a438cae1.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/e20b7571-bacb-4807-9f7d-0ec28255622c.fd301526f54fd69cb494edb6a438cae1.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/e20b7571-bacb-4807-9f7d-0ec28255622c.fd301526f54fd69cb494edb6a438cae1.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/e20b7571-bacb-4807-9f7d-0ec28255622c.fd301526f54fd69cb494edb6a438cae1.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/e20b7571-bacb-4807-9f7d-0ec28255622c.fd301526f54fd69cb494edb6a438cae1.jpeg" />
       <description>&lt;p&gt;$10.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/e20b7571-bacb-4807-9f7d-0ec28255622c.fd301526f54fd69cb494edb6a438cae1.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2PR5G5TT78FC</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -450,8 +640,8 @@
       <title>Yupik Sriracha Mix, 170 g, Savory Crunchy Snack, Spicy Blend, BBQ Trail Mix, Protein Snacks, Cashews, Wasabi Peas, Pretzels, Game Night &amp; Party Snack - $5.99</title>
       <link>https://www.walmart.ca/en/ip/Yupik-Sriracha-Mix-170-g-Savory-Crunchy-Snack-Spicy-Blend-BBQ-Trail-Mix-Protein-Snacks-Cashews-Wasabi-Peas-Pretzels-Game-Night-Party-Snack/6L9ZTNPD2HOM</link>
       <enclosure url="https://i5.walmartimages.ca/asr/3dce206a-6b98-4116-aef9-66dd55fe4222.1327a078594c05c1abfa9d342112fc3e.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/3dce206a-6b98-4116-aef9-66dd55fe4222.1327a078594c05c1abfa9d342112fc3e.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/3dce206a-6b98-4116-aef9-66dd55fe4222.1327a078594c05c1abfa9d342112fc3e.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/3dce206a-6b98-4116-aef9-66dd55fe4222.1327a078594c05c1abfa9d342112fc3e.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/3dce206a-6b98-4116-aef9-66dd55fe4222.1327a078594c05c1abfa9d342112fc3e.jpeg" />
       <description>&lt;p&gt;$5.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/3dce206a-6b98-4116-aef9-66dd55fe4222.1327a078594c05c1abfa9d342112fc3e.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-6L9ZTNPD2HOM</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -460,8 +650,8 @@
       <title>BIGS Sunflower Seeds - $6.39</title>
       <link>https://www.walmart.ca/en/ip/BIGS-Sunflower-Seeds/3ULAT9KF93W6</link>
       <enclosure url="https://i5.walmartimages.ca/asr/2e7f6510-6983-4d0e-85ce-4bb3cd2ab097.99b17db49e0564dbe1e4185cf189578b.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/2e7f6510-6983-4d0e-85ce-4bb3cd2ab097.99b17db49e0564dbe1e4185cf189578b.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/2e7f6510-6983-4d0e-85ce-4bb3cd2ab097.99b17db49e0564dbe1e4185cf189578b.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/2e7f6510-6983-4d0e-85ce-4bb3cd2ab097.99b17db49e0564dbe1e4185cf189578b.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/2e7f6510-6983-4d0e-85ce-4bb3cd2ab097.99b17db49e0564dbe1e4185cf189578b.png" />
       <description>&lt;p&gt;$6.39&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/2e7f6510-6983-4d0e-85ce-4bb3cd2ab097.99b17db49e0564dbe1e4185cf189578b.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-3ULAT9KF93W6</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -470,8 +660,8 @@
       <title>SinFit Protein Chips - Dill Pickle - $3.77</title>
       <link>https://www.walmart.ca/en/ip/SinFit-Protein-Chips-Dill-Pickle/18HID393G7NG</link>
       <enclosure url="https://i5.walmartimages.ca/asr/dbee2424-0b4f-4ff8-bff7-92b1d612e36b.da955b9f92d0fdc5a9ed1b27a8e69230.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/dbee2424-0b4f-4ff8-bff7-92b1d612e36b.da955b9f92d0fdc5a9ed1b27a8e69230.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/dbee2424-0b4f-4ff8-bff7-92b1d612e36b.da955b9f92d0fdc5a9ed1b27a8e69230.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/dbee2424-0b4f-4ff8-bff7-92b1d612e36b.da955b9f92d0fdc5a9ed1b27a8e69230.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/dbee2424-0b4f-4ff8-bff7-92b1d612e36b.da955b9f92d0fdc5a9ed1b27a8e69230.jpeg" />
       <description>&lt;p&gt;$3.77&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/dbee2424-0b4f-4ff8-bff7-92b1d612e36b.da955b9f92d0fdc5a9ed1b27a8e69230.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-18HID393G7NG</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -480,8 +670,8 @@
       <title>FitBite Cassava Chips - Chili Lime Flavour - $5.09</title>
       <link>https://www.walmart.ca/en/ip/FitBite-Cassava-Chips-Chili-Lime-Flavour/63VHISRVQYJT</link>
       <enclosure url="https://i5.walmartimages.ca/asr/f13f6d63-4f24-4d43-bcfd-9ee39c4efe80.327ea382b601af7ceabdfda9e8b53718.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/f13f6d63-4f24-4d43-bcfd-9ee39c4efe80.327ea382b601af7ceabdfda9e8b53718.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/f13f6d63-4f24-4d43-bcfd-9ee39c4efe80.327ea382b601af7ceabdfda9e8b53718.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/f13f6d63-4f24-4d43-bcfd-9ee39c4efe80.327ea382b601af7ceabdfda9e8b53718.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/f13f6d63-4f24-4d43-bcfd-9ee39c4efe80.327ea382b601af7ceabdfda9e8b53718.png" />
       <description>&lt;p&gt;$5.09&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/f13f6d63-4f24-4d43-bcfd-9ee39c4efe80.327ea382b601af7ceabdfda9e8b53718.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-63VHISRVQYJT</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -490,8 +680,8 @@
       <title>Nestle Japan Kit Kat Original Milk Chocolate 11 Mini Bars 127.6g - $10.59</title>
       <link>https://www.walmart.ca/en/ip/Nestle-Japan-Kit-Kat-Original-Milk-Chocolate-11-Mini-Bars-127-6g/3ZIY146SUK0J</link>
       <enclosure url="https://i5.walmartimages.ca/asr/0eb600a5-1e39-4495-a138-f605d2089fec.9b343ab3b12a74b2a62ae3201064482d.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/0eb600a5-1e39-4495-a138-f605d2089fec.9b343ab3b12a74b2a62ae3201064482d.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/0eb600a5-1e39-4495-a138-f605d2089fec.9b343ab3b12a74b2a62ae3201064482d.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/0eb600a5-1e39-4495-a138-f605d2089fec.9b343ab3b12a74b2a62ae3201064482d.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/0eb600a5-1e39-4495-a138-f605d2089fec.9b343ab3b12a74b2a62ae3201064482d.jpeg" />
       <description>&lt;p&gt;$10.59&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/0eb600a5-1e39-4495-a138-f605d2089fec.9b343ab3b12a74b2a62ae3201064482d.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-3ZIY146SUK0J</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -500,8 +690,8 @@
       <title>Everland Organic Jumbo Green Raisins, Unsulfured, No Sugar Added, Naturally Sweet Healthy Snack- 227 g - $11.99</title>
       <link>https://www.walmart.ca/en/ip/Everland-Organic-Jumbo-Green-Raisins-Unsulfured-No-Sugar-Added-Naturally-Sweet-Healthy-Snack-227-g/4CR7Z6KIFGHW</link>
       <enclosure url="https://i5.walmartimages.ca/asr/a1f10b27-2e01-4c34-9b02-e7af68279500.907b30cbf79d1c46fc16f8cabe2583df.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/a1f10b27-2e01-4c34-9b02-e7af68279500.907b30cbf79d1c46fc16f8cabe2583df.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/a1f10b27-2e01-4c34-9b02-e7af68279500.907b30cbf79d1c46fc16f8cabe2583df.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/a1f10b27-2e01-4c34-9b02-e7af68279500.907b30cbf79d1c46fc16f8cabe2583df.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/a1f10b27-2e01-4c34-9b02-e7af68279500.907b30cbf79d1c46fc16f8cabe2583df.png" />
       <description>&lt;p&gt;$11.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/a1f10b27-2e01-4c34-9b02-e7af68279500.907b30cbf79d1c46fc16f8cabe2583df.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-4CR7Z6KIFGHW</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -510,8 +700,8 @@
       <title>Sana Dark Chocolate-style Bar, No Added Sugar 75g - $4.97</title>
       <link>https://www.walmart.ca/en/ip/Sana-Dark-Chocolate-style-Bar-No-Added-Sugar-75g/6G8AL2BRAIKI</link>
       <enclosure url="https://i5.walmartimages.ca/asr/5867884c-b6af-4e99-b7a9-cf8a3ad0e07d.10d845346da4e35c8bb7a26bd87648bd.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5867884c-b6af-4e99-b7a9-cf8a3ad0e07d.10d845346da4e35c8bb7a26bd87648bd.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/5867884c-b6af-4e99-b7a9-cf8a3ad0e07d.10d845346da4e35c8bb7a26bd87648bd.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/5867884c-b6af-4e99-b7a9-cf8a3ad0e07d.10d845346da4e35c8bb7a26bd87648bd.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/5867884c-b6af-4e99-b7a9-cf8a3ad0e07d.10d845346da4e35c8bb7a26bd87648bd.jpeg" />
       <description>&lt;p&gt;$4.97&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/5867884c-b6af-4e99-b7a9-cf8a3ad0e07d.10d845346da4e35c8bb7a26bd87648bd.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-6G8AL2BRAIKI</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -520,8 +710,8 @@
       <title>SinFit Protein Chips - Pizza - $3.77</title>
       <link>https://www.walmart.ca/en/ip/SinFit-Protein-Chips-Pizza/6000208774079</link>
       <enclosure url="https://i5.walmartimages.ca/asr/57b9fb42-6b34-4d4d-8d14-2c3f4bbf9361.abe7ce655326b887fc689ad85069f9b7.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/57b9fb42-6b34-4d4d-8d14-2c3f4bbf9361.abe7ce655326b887fc689ad85069f9b7.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/57b9fb42-6b34-4d4d-8d14-2c3f4bbf9361.abe7ce655326b887fc689ad85069f9b7.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/57b9fb42-6b34-4d4d-8d14-2c3f4bbf9361.abe7ce655326b887fc689ad85069f9b7.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/57b9fb42-6b34-4d4d-8d14-2c3f4bbf9361.abe7ce655326b887fc689ad85069f9b7.jpeg" />
       <description>&lt;p&gt;$3.77&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/57b9fb42-6b34-4d4d-8d14-2c3f4bbf9361.abe7ce655326b887fc689ad85069f9b7.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2WAFUPF28EIT</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -530,8 +720,8 @@
       <title>Oreo Thins Matcha Green Tea Fig Creme Crispy Cookies 190g - $9.99</title>
       <link>https://www.walmart.ca/en/ip/Oreo-Thins-Matcha-Green-Tea-Fig-Creme-Crispy-Cookies-190g/20UGPU15EOQ0</link>
       <enclosure url="https://i5.walmartimages.ca/asr/ce096563-d104-4c35-932a-829590f81153.3f576cedf05a429a739e10bebfc613b0.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/ce096563-d104-4c35-932a-829590f81153.3f576cedf05a429a739e10bebfc613b0.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/ce096563-d104-4c35-932a-829590f81153.3f576cedf05a429a739e10bebfc613b0.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/ce096563-d104-4c35-932a-829590f81153.3f576cedf05a429a739e10bebfc613b0.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/ce096563-d104-4c35-932a-829590f81153.3f576cedf05a429a739e10bebfc613b0.png" />
       <description>&lt;p&gt;$9.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/ce096563-d104-4c35-932a-829590f81153.3f576cedf05a429a739e10bebfc613b0.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-20UGPU15EOQ0</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -540,8 +730,8 @@
       <title>Elan Rainforest Mix - $5.99</title>
       <link>https://www.walmart.ca/en/ip/Elan-Rainforest-Mix/6000197699345</link>
       <enclosure url="https://i5.walmartimages.ca/asr/ed64be24-a753-442a-9d0e-ba02c67e9076.44c6e93654a0259e621186e18e45e656.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/ed64be24-a753-442a-9d0e-ba02c67e9076.44c6e93654a0259e621186e18e45e656.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/ed64be24-a753-442a-9d0e-ba02c67e9076.44c6e93654a0259e621186e18e45e656.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/ed64be24-a753-442a-9d0e-ba02c67e9076.44c6e93654a0259e621186e18e45e656.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/ed64be24-a753-442a-9d0e-ba02c67e9076.44c6e93654a0259e621186e18e45e656.jpeg" />
       <description>&lt;p&gt;$5.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/ed64be24-a753-442a-9d0e-ba02c67e9076.44c6e93654a0259e621186e18e45e656.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-35NZ7FAXXS3L</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -550,8 +740,8 @@
       <title>Amos Peelerz Watermelon Peelable Gummy 65g - $3.99</title>
       <link>https://www.walmart.ca/en/ip/Amos-Peelerz-Watermelon-Peelable-Gummy-65g/773W1XYIDTAD</link>
       <enclosure url="https://i5.walmartimages.ca/asr/26fae285-286b-4d2c-8e99-95cab39b2027.897e47736528d795e2a33bef8e78035b.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/26fae285-286b-4d2c-8e99-95cab39b2027.897e47736528d795e2a33bef8e78035b.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/26fae285-286b-4d2c-8e99-95cab39b2027.897e47736528d795e2a33bef8e78035b.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/26fae285-286b-4d2c-8e99-95cab39b2027.897e47736528d795e2a33bef8e78035b.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/26fae285-286b-4d2c-8e99-95cab39b2027.897e47736528d795e2a33bef8e78035b.jpeg" />
       <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/26fae285-286b-4d2c-8e99-95cab39b2027.897e47736528d795e2a33bef8e78035b.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-773W1XYIDTAD</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -560,8 +750,8 @@
       <title>Jakemans Maple Leaf Hard Candy With Canadian Maple Syrup 80g - $7.99</title>
       <link>https://www.walmart.ca/en/ip/Jakemans-Maple-Leaf-Hard-Candy-With-Canadian-Maple-Syrup-80g/3XM1F0A0ZXWN</link>
       <enclosure url="https://i5.walmartimages.ca/asr/a8082cea-e03c-4013-8c85-f4a669b58221.a9f29e85303262315148097dec824a15.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/a8082cea-e03c-4013-8c85-f4a669b58221.a9f29e85303262315148097dec824a15.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/a8082cea-e03c-4013-8c85-f4a669b58221.a9f29e85303262315148097dec824a15.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/a8082cea-e03c-4013-8c85-f4a669b58221.a9f29e85303262315148097dec824a15.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/a8082cea-e03c-4013-8c85-f4a669b58221.a9f29e85303262315148097dec824a15.jpeg" />
       <description>&lt;p&gt;$7.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/a8082cea-e03c-4013-8c85-f4a669b58221.a9f29e85303262315148097dec824a15.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-3XM1F0A0ZXWN</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -570,8 +760,8 @@
       <title>Fitbite - Cassava Chips, 100g | Multiple Flavours - $5.09</title>
       <link>https://www.walmart.ca/en/ip/Fitbite-Cassava-Chips-100g-Multiple-Flavours/58L9HEJ7XJ3T</link>
       <enclosure url="https://i5.walmartimages.ca/asr/4cae1ce4-a304-4192-97ec-4a30cbcca083.36a7243b3a7a6126cc98fa5c3956093a.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/4cae1ce4-a304-4192-97ec-4a30cbcca083.36a7243b3a7a6126cc98fa5c3956093a.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/4cae1ce4-a304-4192-97ec-4a30cbcca083.36a7243b3a7a6126cc98fa5c3956093a.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/4cae1ce4-a304-4192-97ec-4a30cbcca083.36a7243b3a7a6126cc98fa5c3956093a.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/4cae1ce4-a304-4192-97ec-4a30cbcca083.36a7243b3a7a6126cc98fa5c3956093a.jpeg?odnHeight=180&amp;odnWidth=180&amp;odnBg=FFFFFF" />
       <description>&lt;p&gt;$5.09&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/4cae1ce4-a304-4192-97ec-4a30cbcca083.36a7243b3a7a6126cc98fa5c3956093a.jpeg?odnHeight=180&amp;amp;odnWidth=180&amp;amp;odnBg=FFFFFF&amp;amp;odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-58L9HEJ7XJ3T</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -580,8 +770,8 @@
       <title>Amos Peelerz World Cup Strawberry Orange Peelable Gummy 65g - $3.99</title>
       <link>https://www.walmart.ca/en/ip/Amos-Peelerz-World-Cup-Strawberry-Orange-Peelable-Gummy-65g/68T4YSX6PPYA</link>
       <enclosure url="https://i5.walmartimages.ca/asr/fbc4bd7b-ae58-4d90-86c6-54a54d59c97e.aa185644fbee42a6d0b1825c08682465.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fbc4bd7b-ae58-4d90-86c6-54a54d59c97e.aa185644fbee42a6d0b1825c08682465.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/fbc4bd7b-ae58-4d90-86c6-54a54d59c97e.aa185644fbee42a6d0b1825c08682465.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fbc4bd7b-ae58-4d90-86c6-54a54d59c97e.aa185644fbee42a6d0b1825c08682465.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/fbc4bd7b-ae58-4d90-86c6-54a54d59c97e.aa185644fbee42a6d0b1825c08682465.jpeg" />
       <description>&lt;p&gt;$3.99&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/fbc4bd7b-ae58-4d90-86c6-54a54d59c97e.aa185644fbee42a6d0b1825c08682465.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-68T4YSX6PPYA</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -590,8 +780,8 @@
       <title>Everland Organic Black Chia Seeds, 340g, High Fiber Superfood Seeds - $10.49</title>
       <link>https://www.walmart.ca/en/ip/Everland-Organic-Black-Chia-Seeds-340g-High-Fiber-Superfood-Seeds/2GS27EYIAYHU</link>
       <enclosure url="https://i5.walmartimages.ca/asr/c2baa2c2-843b-422a-b028-40ec6c66db86.6e408fe076ffc3e1bf812aacc357a8d2.png" type="image/png" length="0" />
-      <media:content type="image/png" url="https://i5.walmartimages.ca/asr/c2baa2c2-843b-422a-b028-40ec6c66db86.6e408fe076ffc3e1bf812aacc357a8d2.png" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/c2baa2c2-843b-422a-b028-40ec6c66db86.6e408fe076ffc3e1bf812aacc357a8d2.png" />
+      <ns0:content type="image/png" url="https://i5.walmartimages.ca/asr/c2baa2c2-843b-422a-b028-40ec6c66db86.6e408fe076ffc3e1bf812aacc357a8d2.png" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/c2baa2c2-843b-422a-b028-40ec6c66db86.6e408fe076ffc3e1bf812aacc357a8d2.png" />
       <description>&lt;p&gt;$10.49&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/c2baa2c2-843b-422a-b028-40ec6c66db86.6e408fe076ffc3e1bf812aacc357a8d2.png?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-2GS27EYIAYHU</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
@@ -600,8 +790,8 @@
       <title>CLIF BUILDERS Low Sugar Protein Bars, Peanut Butter Chocolate Flavour, 16g of Protein per bar, Low Sugar, No Artificial Sweeteners - $2.98</title>
       <link>https://www.walmart.ca/en/ip/CLIF-BUILDERS-Low-Sugar-Protein-Bars-Peanut-Butter-Chocolate-Flavour-16g-of-Protein-per-bar-Low-Sugar-No-Artificial-Sweeteners/4F4TIQNZUSNT</link>
       <enclosure url="https://i5.walmartimages.ca/asr/fb2a5401-3358-428b-b444-d6ec9c0808ec.2b932dd859a353beabc5ef8890a73d12.jpeg" type="image/jpeg" length="0" />
-      <media:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fb2a5401-3358-428b-b444-d6ec9c0808ec.2b932dd859a353beabc5ef8890a73d12.jpeg" medium="image" />
-      <media:thumbnail url="https://i5.walmartimages.ca/asr/fb2a5401-3358-428b-b444-d6ec9c0808ec.2b932dd859a353beabc5ef8890a73d12.jpeg" />
+      <ns0:content type="image/jpeg" url="https://i5.walmartimages.ca/asr/fb2a5401-3358-428b-b444-d6ec9c0808ec.2b932dd859a353beabc5ef8890a73d12.jpeg" medium="image" />
+      <ns0:thumbnail url="https://i5.walmartimages.ca/asr/fb2a5401-3358-428b-b444-d6ec9c0808ec.2b932dd859a353beabc5ef8890a73d12.jpeg" />
       <description>&lt;p&gt;$2.98&lt;/p&gt;&lt;p&gt;&lt;img src="https://i5.walmartimages.ca/asr/fb2a5401-3358-428b-b444-d6ec9c0808ec.2b932dd859a353beabc5ef8890a73d12.jpeg?odnWidth=400" width="400" /&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">walmart-snack-4F4TIQNZUSNT</guid>
       <pubDate>Wed, 30 Dec 2026 22:02:07 +0000</pubDate>
